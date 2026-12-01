@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Skincare built for Indian skin</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Peptide-led skincare for Indian skin, built with its community. Follow along and help name the brand.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f3eee6;--card:#fbf8f3;--tx:#16110f;--mu:#6f645c;--ln:#ddd3c7;--ac:#c47054;--ink:#16110f;--onink:#f3eee6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16110f;--card:#211a17;--tx:#f3eee6;--mu:#a99d94;--ln:#352b26;--ac:#d98a70;--ink:#f3eee6;--onink:#16110f}}
+:root[data-theme="dark"]{--bg:#16110f;--card:#211a17;--tx:#f3eee6;--mu:#a99d94;--ln:#352b26;--ac:#d98a70;--ink:#f3eee6;--onink:#16110f}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 Inter,-apple-system,"Helvetica Neue",Arial,sans-serif;padding-bottom:90px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.w{max-width:640px;margin:0 auto;padding:0 20px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.lg{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;text-decoration:none;color:var(--tx)}
+h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1.04;margin:0}
+h1{font-size:clamp(44px,12vw,68px)}h1 em,h2 em{font-style:normal;color:var(--ac)}h2{font-size:clamp(30px,8vw,40px);margin:0 0 14px}h3{font-size:19px;letter-spacing:-.01em;line-height:1.2;margin:0 0 6px}
+.sub{font-size:18px;color:var(--mu);margin:16px 0 0}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:999px;padding:17px 24px;font:600 17px Inter,sans-serif;cursor:pointer;text-decoration:none;background:var(--ink);color:var(--onink)}
+.btn.o{background:transparent;color:var(--tx);border:1.5px solid var(--ln)}.btn.a{background:var(--ac);color:#fff}
+.q{background:var(--card);border:1px solid var(--ln);border-radius:28px;padding:22px;margin-top:28px}
+.q h2{font-size:28px}.step{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mu);font-weight:600;margin-bottom:10px}
+.opt{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;background:var(--bg);border:1.5px solid var(--ln);border-radius:18px;padding:18px;margin-top:10px;font:600 17px Inter,sans-serif;color:var(--tx);cursor:pointer}
+.opt:hover,.opt:focus-visible{border-color:var(--tx)}.opt span{color:var(--ac);font-size:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.chip{border:1.5px solid var(--ln);background:var(--bg);color:var(--tx);border-radius:999px;padding:10px 16px;font:600 15px Inter,sans-serif;cursor:pointer}.chip.on{background:var(--ink);color:var(--onink);border-color:var(--ink)}
+input{width:100%;padding:16px;border-radius:16px;border:1.5px solid var(--ln);background:var(--bg);color:var(--tx);font:400 17px Inter,sans-serif;margin:12px 0}
+.back{background:none;border:0;color:var(--mu);font:600 14px Inter,sans-serif;cursor:pointer;padding:0 0 12px}
+.scr{display:none}.scr.on{display:block}
+.bar{height:10px;background:var(--ln);border-radius:9px;overflow:hidden;margin:10px 0 6px}.bar i{display:block;height:100%;background:var(--ac);border-radius:9px}
+.prog{font-size:14px;color:var(--mu);display:flex;justify-content:space-between}
+section{padding:54px 0 0}.cards{display:grid;gap:12px}.c{background:var(--card);border:1px solid var(--ln);border-radius:22px;padding:20px}.c p{margin:0;color:var(--mu);font-size:15px}
+.n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ac);color:#fff;font-weight:800;margin-bottom:10px}
+a.as{color:var(--ac);font-weight:800;text-decoration:none;vertical-align:super;font-size:.75em}
+.note{border-left:3px solid var(--ac);padding:2px 0 2px 14px;color:var(--mu);margin-top:16px;font-size:15px}
+details{border-bottom:1px solid var(--ln);padding:16px 0}summary{font-weight:600;font-size:17px;cursor:pointer}details p{color:var(--mu);margin:10px 0 0}
+.refs{font-size:13px;color:var(--mu);padding-left:18px}.refs li{margin:8px 0}.refs a{color:var(--ac);word-break:break-all}.refs li:target{background:color-mix(in srgb,var(--ac) 18%,transparent)}
+footer{padding:50px 0 20px;font-size:13px;color:var(--mu)}
+.fix{position:fixed;left:0;right:0;bottom:0;padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--ln);z-index:9}.fix .btn{max-width:600px;margin:0 auto}
+</style></head><body>
+<div class="w">
+<nav><a class="lg" href="#top" id="top"><svg width="38" height="20" viewBox="0 0 38 20" aria-hidden="true"><path d="M6 11L19 5L33 11" stroke="var(--tx)" stroke-width="2" fill="none"/><circle cx="6" cy="11" r="5" fill="var(--tx)"/><circle cx="19" cy="5" r="3.5" fill="var(--tx)"/><circle cx="33" cy="11" r="5" fill="var(--tx)"/></svg><span id="bn"></span></a><a class="lg" id="ign" style="font-weight:400;color:var(--mu)">Instagram ↗</a></nav>
+
+<header>
+<h1>Skincare built for <em>Indian skin.</em></h1>
+<p class="sub">Peptide-led, gentle-first, and shaped by the people who’ll use it. No brand name yet. At 10,000 followers, you choose it.</p>
+
+<div class="q" id="quiz">
+<div class="scr on" id="s0"><div class="step">Start here</div><h2>What brings you here?</h2>
+<button class="opt" data-go="follow">I want to follow the build <span>→</span></button>
+<button class="opt" data-go="concern">I have a skin concern to share <span>→</span></button>
+<button class="opt" data-go="name">I want to help name the brand <span>→</span></button>
+<button class="opt" data-go="list">Add me to the founding list <span>→</span></button></div>
+
+<div class="scr" id="follow"><button class="back" data-go="s0">← Back</button><h2>Join the first 10,000.</h2><p class="sub" style="margin:0 0 16px">Daily skin science, honest answers, and early votes on textures, packaging and the brand name.</p><a class="btn a" id="ig1" target="_blank" rel="noopener">Follow on Instagram</a></div>
+
+<div class="scr" id="concern"><button class="back" data-go="s0">← Back</button><h2>What’s your skin concern?</h2><p class="sub" style="margin:0">Pick all that apply.</p>
+<div class="chips" id="chips"></div><button class="btn" data-send="concern">Send my answers</button></div>
+
+<div class="scr" id="name"><button class="back" data-go="s0">← Back</button><h2>Got a name idea?</h2><p class="sub" style="margin:0">We’ll shortlist names (after trademark checks) and the community votes at 10K.</p><input id="ni" placeholder="Your brand name idea" maxlength="60"><button class="btn" data-send="name">Submit idea</button></div>
+
+<div class="scr" id="list"><button class="back" data-go="s0">← Back</button><h2>Join the founding list.</h2><p class="sub" style="margin:0">Early access, plus a say in what we make first.</p><input id="em" type="email" placeholder="Your email" autocomplete="email"><button class="btn" data-send="list">Join the list</button></div>
+
+<div class="scr" id="done"><div class="step">Thank you</div><h2>You’re in. 🧬</h2><p class="sub" id="dm" style="margin:0 0 16px"></p><a class="btn a" id="ig2" target="_blank" rel="noopener">Follow on Instagram</a></div>
+</div>
+
+<div style="margin-top:26px"><div class="prog"><b style="color:var(--tx)" id="fc"></b><span>vote on the name at 10,000</span></div><div class="bar"><i id="fb"></i></div></div>
+</header>
+
+<section id="why"><h2>Why we’re starting with <em>peptides</em></h2>
+<div class="cards">
+<div class="c"><h3>Gentle first</h3><p>On deeper skin tones, irritation can leave dark marks<a class="as" href="#r5">*</a>. Peptides were well tolerated in clinical testing<a class="as" href="#r8">*</a>.</p></div>
+<div class="c"><h3>Builders, not bleach</h3><p>Peptides are signalling molecules that tell skin cells to support structure and repair<a class="as" href="#r9">*</a>.</p></div>
+<div class="c"><h3>Paired with proven partners</h3><p>We plan to combine peptides with niacinamide, which improved melasma in a randomized trial<a class="as" href="#r7">*</a>, and daily sunscreen.</p></div></div>
+<div class="note"><b>What we won’t claim:</b> peptides aren’t proven to beat retinoids or niacinamide for pigmentation, and results take weeks. Most peptide trials were in lighter skin<a class="as" href="#r8">*</a>. We want to help change that, with you.</div></section>
+
+<section><h2>The gap we’re closing</h2>
+<div class="cards"><div class="c"><h3>80%+</h3><p>of women in a four-city Indian study showed uneven skin colour on the face<a class="as" href="#r1">*</a>.</p></div>
+<div class="c"><h3>Lighter-skin bias</h3><p>Dermatology trials and guidelines have largely been developed in lighter skin tones<a class="as" href="#r2">*</a>.</p></div></div></section>
+
+<section><h2>How we’re building it, <em>together</em></h2>
+<div class="cards">
+<div class="c"><div class="n">1</div><h3>Listen</h3><p>You tell us your concerns, climate and routine.</p></div>
+<div class="c"><div class="n">2</div><h3>Co-create</h3><p>You vote on textures, fragrance, packaging and price.</p></div>
+<div class="c"><div class="n">3</div><h3>Learn together</h3><p>Dermatologist Q&amp;As and honest ingredient explainers.</p></div>
+<div class="c"><div class="n">4</div><h3>Name it</h3><p>At 10,000 followers, you vote on the brand name.</p></div></div></section>
+
+<section><h2>Questions</h2>
+<details><summary>Is this a medical treatment?</summary><p>No. We’re building topical, cosmetic skincare. It isn’t an injectable or a drug, and it doesn’t replace advice from a dermatologist.</p></details>
+<details><summary>Do peptides actually work?</summary><p>In a 12-week double-blind trial, a peptide moisturizer improved the look of fine lines and was well tolerated<a class="as" href="#r8">*</a>. Effects are gradual and modest, and evidence in Indian skin is limited. That’s why we’re building with a community.</p></details>
+<details><summary>When does it launch?</summary><p>No date yet. We’ll announce milestones on Instagram first.</p></details>
+<details><summary>Who picks the name?</summary><p>You do. We’ll clear a shortlist for trademark and handle availability, then the community votes at 10,000 followers.</p></details></section>
+
+<section><h2>Sources</h2><ol class="refs">
+<li id="r1">Nouveau S, et al. Skin hyperpigmentation in Indian population: insights and best practice. <i>Indian J Dermatol</i>. 2016;61(5):487–495. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5029232">PMC5029232</a></li>
+<li id="r2">Hyperpigmentation disorders management in India: a Delphi-based expert consensus. <i>J Cosmet Dermatol</i>. 2026. <a href="https://doi.org/10.1111/jocd.71188">doi:10.1111/jocd.71188</a></li>
+<li id="r5">Effects of topical retinoids on acne and post-inflammatory hyperpigmentation in patients with skin of color. <i>Am J Clin Dermatol</i>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8776661">PMC8776661</a></li>
+<li id="r7">Navarrete-Solís J, et al. Niacinamide 4% versus hydroquinone 4% in melasma. <i>Dermatol Res Pract</i>. 2011. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3142702">PMC3142702</a></li>
+<li id="r8">Robinson LR, et al. Topical palmitoyl pentapeptide provides improvement in photoaged human facial skin. <i>Int J Cosmet Sci</i>. 2005;27(3):155–160. Subjects were Caucasian women. <a href="https://pubmed.ncbi.nlm.nih.gov/18492182/">PMID 18492182</a></li>
+<li id="r9">Gorouhi F, Maibach HI. Role of topical peptides in preventing or treating aged skin. <i>Int J Cosmet Sci</i>. 2009;31(5):327–345. <a href="https://pubmed.ncbi.nlm.nih.gov/19570099/">PMID 19570099</a></li></ol></section>
+<footer>Educational content, not medical advice. Product claims are cosmetic. Not affiliated with any other brand. © <span id="yr"></span></footer>
+</div>
+<div class="fix"><a class="btn a" id="ig3" target="_blank" rel="noopener"></a></div>
+<script>
+/* CONFIG: edit these */
+var C={BRAND:"made with you",HANDLE:"madewithyou.skin",FOLLOWERS:0,GOAL:10000,FORM_URL:""};
+var IG="https://www.instagram.com/"+C.HANDLE+"/",$=function(i){return document.getElementById(i)};
+$("bn").textContent=C.BRAND;$("yr").textContent=new Date().getFullYear();
+["ign","ig1","ig2","ig3"].forEach(function(i){$(i).href=IG});$("ig3").textContent="Follow @"+C.HANDLE+" on Instagram";
+$("fc").textContent=C.FOLLOWERS.toLocaleString()+" / "+C.GOAL.toLocaleString()+" followers";$("fb").style.width=Math.max(2,C.FOLLOWERS/C.GOAL*100)+"%";
+var cs=["Dark spots","Melasma","Acne marks","Dullness","Dryness","Oiliness","Sensitivity","Uneven tone","Dark circles","Sun protection"];
+cs.forEach(function(t){var b=document.createElement("button");b.className="chip";b.textContent=t;b.onclick=function(){b.classList.toggle("on")};$("chips").appendChild(b)});
+function show(id){document.querySelectorAll(".scr").forEach(function(s){s.classList.remove("on")});$(id).classList.add("on")}
+document.addEventListener("click",function(e){var g=e.target.closest("[data-go]");if(g){show(g.dataset.go);return}
+var s=e.target.closest("[data-send]");if(!s)return;var k=s.dataset.send,data={type:k,at:new Date().toISOString()},msg;
+if(k=="concern"){data.concerns=[].map.call(document.querySelectorAll(".chip.on"),function(c){return c.textContent});if(!data.concerns.length)return;msg="Thanks for sharing. It helps shape what we build first."}
+if(k=="name"){data.name=$("ni").value.trim();if(!data.name)return;msg="Thanks! Your idea goes on the list for the community vote at 10K."}
+if(k=="list"){data.email=$("em").value.trim();if(!/^\S+@\S+\.\S+$/.test(data.email))return;msg="Welcome to the founding list. We’ll be in touch before launch."}
+if(C.FORM_URL){try{fetch(C.FORM_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify(data)})}catch(x){}}
+else msg+=" (Demo mode: connect a form to save answers.)";
+$("dm").textContent=msg+" Follow along so you don’t miss the vote.";show("done")});
+</script></body></html>
