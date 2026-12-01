@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Skincare built for Indian skin</title>
+<html lang="en"><head><meta charset="utf-8"><title>Peptide skincare for Indian skin | made with you</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="assets/profile/favicon.png">
+<meta property="og:title" content="Peptide skincare for Indian skin, built with you"><meta property="og:description" content="Follow the build and help name the brand at 10,000 followers."><meta property="og:type" content="website"><meta property="og:image" content="https://ambiipep.github.io/madewithyou.skin/assets/brand/og.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1a120e">
 <meta name="description" content="Peptide-led skincare for Indian skin, built with its community. Follow along and help name the brand.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
 <style>
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
---bg:#f3eee6;--card:#fbf8f3;--tx:#16110f;--mu:#6f645c;--ln:#ddd3c7;--ac:#c47054;--ink:#16110f;--onink:#f3eee6}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16110f;--card:#211a17;--tx:#f3eee6;--mu:#a99d94;--ln:#352b26;--ac:#d98a70;--ink:#f3eee6;--onink:#16110f}}
-:root[data-theme="dark"]{--bg:#16110f;--card:#211a17;--tx:#f3eee6;--mu:#a99d94;--ln:#352b26;--ac:#d98a70;--ink:#f3eee6;--onink:#16110f}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#1a120e;--card:#261b15;--tx:#f9f2e8;--mu:#bfae98;--ln:#3b2d24;--ac:#e4f38c;--onac:#1a120e;--ink:#f9f2e8;--onink:#1a120e;color-scheme:dark}
 *{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 Inter,-apple-system,"Helvetica Neue",Arial,sans-serif;padding-bottom:90px}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
@@ -15,10 +15,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
 .lg{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;text-decoration:none;color:var(--tx)}
 h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1.04;margin:0}
-h1{font-size:clamp(44px,12vw,68px)}h1 em,h2 em{font-style:normal;color:var(--ac)}h2{font-size:clamp(30px,8vw,40px);margin:0 0 14px}h3{font-size:19px;letter-spacing:-.01em;line-height:1.2;margin:0 0 6px}
+h1{font-size:clamp(44px,12vw,68px)}h1 em,h2 em{font-style:normal;color:var(--ac)}h1,h2{font-family:'Fraunces',Georgia,serif;font-weight:700;letter-spacing:-.02em}h2{font-size:clamp(30px,8vw,40px);margin:0 0 14px}h3{font-size:19px;letter-spacing:-.01em;line-height:1.2;margin:0 0 6px}
 .sub{font-size:18px;color:var(--mu);margin:16px 0 0}
 .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:999px;padding:17px 24px;font:600 17px Inter,sans-serif;cursor:pointer;text-decoration:none;background:var(--ink);color:var(--onink)}
-.btn.o{background:transparent;color:var(--tx);border:1.5px solid var(--ln)}.btn.a{background:var(--ac);color:#fff}
+.btn.o{background:transparent;color:var(--tx);border:1.5px solid var(--ln)}.btn.a{background:var(--ac);color:var(--onac)}
 .q{background:var(--card);border:1px solid var(--ln);border-radius:28px;padding:22px;margin-top:28px}
 .q h2{font-size:28px}.step{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mu);font-weight:600;margin-bottom:10px}
 .opt{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;background:var(--bg);border:1.5px solid var(--ln);border-radius:18px;padding:18px;margin-top:10px;font:600 17px Inter,sans-serif;color:var(--tx);cursor:pointer}
@@ -30,27 +30,31 @@ input{width:100%;padding:16px;border-radius:16px;border:1.5px solid var(--ln);ba
 .bar{height:10px;background:var(--ln);border-radius:9px;overflow:hidden;margin:10px 0 6px}.bar i{display:block;height:100%;background:var(--ac);border-radius:9px}
 .prog{font-size:14px;color:var(--mu);display:flex;justify-content:space-between}
 section{padding:54px 0 0}.cards{display:grid;gap:12px}.c{background:var(--card);border:1px solid var(--ln);border-radius:22px;padding:20px}.c p{margin:0;color:var(--mu);font-size:15px}
-.n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ac);color:#fff;font-weight:800;margin-bottom:10px}
+.n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ac);color:var(--onac);font-weight:800;margin-bottom:10px}
 a.as{color:var(--ac);font-weight:800;text-decoration:none;vertical-align:super;font-size:.75em}
 .note{border-left:3px solid var(--ac);padding:2px 0 2px 14px;color:var(--mu);margin-top:16px;font-size:15px}
 details{border-bottom:1px solid var(--ln);padding:16px 0}summary{font-weight:600;font-size:17px;cursor:pointer}details p{color:var(--mu);margin:10px 0 0}
 .refs{font-size:13px;color:var(--mu);padding-left:18px}.refs li{margin:8px 0}.refs a{color:var(--ac);word-break:break-all}.refs li:target{background:color-mix(in srgb,var(--ac) 18%,transparent)}
 footer{padding:50px 0 20px;font-size:13px;color:var(--mu)}
 .fix{position:fixed;left:0;right:0;bottom:0;padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--ln);z-index:9}.fix .btn{max-width:600px;margin:0 auto}
+.hero{margin:0 -20px;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}.hero img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+header h1{margin-top:-70px;position:relative}
+[hidden]{display:none!important}
 </style></head><body>
 <div class="w">
-<nav><a class="lg" href="#top" id="top"><svg width="38" height="20" viewBox="0 0 38 20" aria-hidden="true"><path d="M6 11L19 5L33 11" stroke="var(--tx)" stroke-width="2" fill="none"/><circle cx="6" cy="11" r="5" fill="var(--tx)"/><circle cx="19" cy="5" r="3.5" fill="var(--tx)"/><circle cx="33" cy="11" r="5" fill="var(--tx)"/></svg><span id="bn"></span></a><a class="lg" id="ign" style="font-weight:400;color:var(--mu)">Instagram ↗</a></nav>
+<nav><a class="lg" href="#top" id="top"><img src="assets/brand/logo-mark.png" alt="" height="26" style="height:26px;width:auto"><span id="bn"></span></a><a class="lg" id="ign" style="font-weight:400;color:var(--mu)">Instagram ↗</a></nav>
 
 <header>
-<h1>Skincare built for <em>Indian skin.</em></h1>
+<div class="hero"><img src="assets/brand/hero.jpg" alt="A glowing golden peptide molecule" width="1200" height="800"></div>
+<h1>Peptide skincare for <em>Indian skin.</em></h1>
 <p class="sub">Peptide-led, gentle-first, and shaped by the people who’ll use it. No brand name yet. At 10,000 followers, you choose it.</p>
 
 <div class="q" id="quiz">
 <div class="scr on" id="s0"><div class="step">Start here</div><h2>What brings you here?</h2>
 <button class="opt" data-go="follow">I want to follow the build <span>→</span></button>
-<button class="opt" data-go="concern">I have a skin concern to share <span>→</span></button>
-<button class="opt" data-go="name">I want to help name the brand <span>→</span></button>
-<button class="opt" data-go="list">Add me to the founding list <span>→</span></button></div>
+<button class="opt" data-go="concern" data-needs-form>I have a skin concern to share <span>→</span></button><a class="opt" id="igc" target="_blank" rel="noopener" style="text-decoration:none" data-no-form hidden>Tell us your skin concern on Instagram <span>→</span></a>
+<button class="opt" data-go="name" data-needs-form>I want to help name the brand <span>→</span></button>
+<button class="opt" data-go="list" data-needs-form>Add me to the founding list <span>→</span></button></div>
 
 <div class="scr" id="follow"><button class="back" data-go="s0">← Back</button><h2>Join the first 10,000.</h2><p class="sub" style="margin:0 0 16px">Daily skin science, honest answers, and early votes on textures, packaging and the brand name.</p><a class="btn a" id="ig1" target="_blank" rel="noopener">Follow on Instagram</a></div>
 
@@ -106,7 +110,8 @@ footer{padding:50px 0 20px;font-size:13px;color:var(--mu)}
 var C={BRAND:"made with you",HANDLE:"madewithyou.skin",FOLLOWERS:0,GOAL:10000,FORM_URL:""};
 var IG="https://www.instagram.com/"+C.HANDLE+"/",$=function(i){return document.getElementById(i)};
 $("bn").textContent=C.BRAND;$("yr").textContent=new Date().getFullYear();
-["ign","ig1","ig2","ig3"].forEach(function(i){$(i).href=IG});$("ig3").textContent="Follow @"+C.HANDLE+" on Instagram";
+["ign","ig1","ig2","ig3"].forEach(function(i){$(i).href=IG});$("ig3").textContent="Follow @"+C.HANDLE;
+document.querySelectorAll("[data-needs-form]").forEach(function(e){e.hidden=!C.FORM_URL});document.querySelectorAll("[data-no-form]").forEach(function(e){e.hidden=!!C.FORM_URL;e.href=IG});
 $("fc").textContent=C.FOLLOWERS.toLocaleString()+" / "+C.GOAL.toLocaleString()+" followers";$("fb").style.width=Math.max(2,C.FOLLOWERS/C.GOAL*100)+"%";
 var cs=["Dark spots","Melasma","Acne marks","Dullness","Dryness","Oiliness","Sensitivity","Uneven tone","Dark circles","Sun protection"];
 cs.forEach(function(t){var b=document.createElement("button");b.className="chip";b.textContent=t;b.onclick=function(){b.classList.toggle("on")};$("chips").appendChild(b)});
@@ -117,6 +122,6 @@ if(k=="concern"){data.concerns=[].map.call(document.querySelectorAll(".chip.on")
 if(k=="name"){data.name=$("ni").value.trim();if(!data.name)return;msg="Thanks! Your idea goes on the list for the community vote at 10K."}
 if(k=="list"){data.email=$("em").value.trim();if(!/^\S+@\S+\.\S+$/.test(data.email))return;msg="Welcome to the founding list. We’ll be in touch before launch."}
 if(C.FORM_URL){try{fetch(C.FORM_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify(data)})}catch(x){}}
-else msg+=" (Demo mode: connect a form to save answers.)";
+
 $("dm").textContent=msg+" Follow along so you don’t miss the vote.";show("done")});
 </script></body></html>
