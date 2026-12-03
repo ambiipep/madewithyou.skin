@@ -40,6 +40,19 @@ footer{padding:50px 0 20px;font-size:13px;color:var(--mu)}
 .hero{margin:0 -20px;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}.hero img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 header h1{margin-top:-70px;position:relative}
 [hidden]{display:none!important}
+.sr{margin:40px -20px 0}.srh{display:flex;align-items:baseline;justify-content:space-between;padding:0 20px 12px}.srh .step{margin:0}.srh span{font-size:13px;color:var(--mu)}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--ac);letter-spacing:.08em;text-transform:uppercase}.live i{width:7px;height:7px;border-radius:50%;background:var(--ac);animation:pl 1.8s infinite}
+@keyframes pl{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ac) 60%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;padding:2px 20px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.strip::-webkit-scrollbar{display:none}
+.pc{flex:0 0 46%;max-width:220px;scroll-snap-align:start;text-decoration:none;color:var(--tx)}
+.pc .im{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:var(--card)}
+.pc img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s}.pc:hover img{transform:scale(1.03)}
+.pc .tg{position:absolute;left:10px;top:10px;background:var(--ac);color:var(--onac);font-size:11px;font-weight:800;border-radius:999px;padding:4px 9px}
+.pc.lk .im{display:grid;place-items:center;text-align:center;padding:16px;background:radial-gradient(circle at 50% 35%,#3a2618,var(--card) 70%)}
+.pc.lk .im b{display:block;font:700 40px 'Fraunces',Georgia,serif;color:color-mix(in srgb,var(--tx) 30%,transparent)}.pc.lk .im small{display:block;margin-top:8px;font-size:12px;color:var(--mu)}
+.pc p{margin:8px 2px 0;font-size:14px;font-weight:600;line-height:1.3}.pc p span{display:block;font-weight:400;font-size:13px;color:var(--mu)}.pc p em{font-style:normal}.pc p .tg2{color:var(--ac);font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+@media (min-width:600px){.pc{flex-basis:30%}}
+@media (prefers-reduced-motion:reduce){.live i{animation:none}.pc img{transition:none}}
 </style></head><body>
 <div class="w">
 <nav><a class="lg" href="#top" id="top"><img src="assets/brand/logo-mark.png" alt="" height="26" style="height:26px;width:auto"><span id="bn"></span></a><a class="lg" id="ign" style="font-weight:400;color:var(--mu)">Instagram ↗</a></nav>
@@ -48,6 +61,9 @@ header h1{margin-top:-70px;position:relative}
 <div class="hero"><img src="assets/brand/hero.jpg" alt="A glowing golden peptide molecule" width="1200" height="800"></div>
 <h1>Peptide skincare for <em>Indian skin.</em></h1>
 <p class="sub">Peptide-led, gentle-first, and shaped by the people who’ll use it. No brand name yet. At 10,000 followers, you choose it.</p>
+
+<div class="sr" aria-labelledby="srt"><div class="srh"><div><div class="step" id="srt">Skin, decoded · the series</div><span class="live" id="srl"><i></i>New part daily</span></div><span id="src"></span></div>
+<div class="strip" id="strip" role="list"></div></div>
 
 <div class="q" id="quiz">
 <div class="scr on" id="s0"><div class="step">Start here</div><h2>What brings you here?</h2>
@@ -113,6 +129,22 @@ $("bn").textContent=C.BRAND;$("yr").textContent=new Date().getFullYear();
 ["ign","ig1","ig2","ig3"].forEach(function(i){$(i).href=IG});$("ig3").textContent="Follow @"+C.HANDLE;
 document.querySelectorAll("[data-needs-form]").forEach(function(e){e.hidden=!C.FORM_URL});document.querySelectorAll("[data-no-form]").forEach(function(e){e.hidden=!!C.FORM_URL;e.href=IG});
 $("fc").textContent=C.FOLLOWERS.toLocaleString()+" / "+C.GOAL.toLocaleString()+" followers";$("fb").style.width=Math.max(2,C.FOLLOWERS/C.GOAL*100)+"%";
+/* SERIES: add a part per line. at = go-live time in IST. url = Instagram post link (optional; falls back to the profile). */
+var S=[
+{n:1,t:"Your face is a 3-storey building",at:"2026-12-03T11:00",img:"assets/series/part1.jpg",alt:"Skin, decoded Part 1 cover: three glass layers of skin",url:""},
+{n:2,t:"Why your top layer needs to be dead",at:"2026-12-04T11:00",img:"assets/series/part2.jpg",alt:"Skin, decoded Part 2 cover: a glass brick wall of skin cells",url:""},
+{n:3,t:"Why your skin is brown",at:"2026-12-05T11:00"},
+{n:4,t:"Why a pimple leaves a mark",at:"2026-12-06T11:00"},
+{n:5,t:"Is brown skin really “sensitive”?",at:"2026-12-07T11:00"},
+{n:6,t:"The mattress under your skin",at:"2026-12-08T11:00"},
+{n:7,t:"Where peptides come in",at:"2026-12-09T11:00"}];
+(function(){var now=Date.now(),live=0,first=null,el=$("strip");
+S.forEach(function(p){var ts=Date.parse(p.at+":00+05:30"),on=now>=ts&&p.img,a=document.createElement(on?"a":"div");a.className="pc"+(on?"":" lk");a.setAttribute("role","listitem");
+var d=new Date(ts).toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short",timeZone:"Asia/Kolkata"});
+if(on){live++;a.href=p.url||IG;a.target="_blank";a.rel="noopener";a.innerHTML='<div class="im"><img loading="lazy" width="540" height="675"></div><p><span class="tg2">Part '+p.n+'</span><em></em></p>';a.querySelector("img").src=p.img;a.querySelector("img").alt=p.alt;a.querySelector("em").textContent=p.t}
+else{if(!first)first=a;a.innerHTML='<div class="im"><div><b>'+p.n+'</b>🔒<small>Unlocks '+d+'</small></div></div><p></p>';a.setAttribute("aria-label","Part "+p.n+", coming "+d);a.querySelector("p").innerHTML='Part '+p.n+'<span></span>';a.querySelector("span").textContent="Coming soon"}
+el.appendChild(a)});
+$("src").textContent=live+" of "+S.length+" out";if(!live||live==S.length)$("srl").hidden=true})();
 var cs=["Dark spots","Melasma","Acne marks","Dullness","Dryness","Oiliness","Sensitivity","Uneven tone","Dark circles","Sun protection"];
 cs.forEach(function(t){var b=document.createElement("button");b.className="chip";b.textContent=t;b.onclick=function(){b.classList.toggle("on")};$("chips").appendChild(b)});
 function show(id){document.querySelectorAll(".scr").forEach(function(s){s.classList.remove("on")});$(id).classList.add("on")}
