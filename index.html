@@ -79,6 +79,12 @@ header h1{margin-top:-70px;position:relative}
 .c{transition:border-color .3s}.c:hover{border-color:color-mix(in srgb,var(--ac) 45%,var(--ln))}
 .mo #fb{width:2%!important;transition:width 1.8s cubic-bezier(.2,.7,.2,1) .3s}
 .mo .fix{transform:translateY(110%);transition:transform .5s cubic-bezier(.2,.7,.2,1)}.mo .fix.up{transform:none}
+
+/* LIVE GRAPHICS */
+.hero{position:relative;touch-action:pan-y;transform-origin:50% 30%}.hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1.4s ease;cursor:grab}
+.hero.gl canvas{opacity:1}.hero.gl img{opacity:0;transition:opacity 1.4s ease}.hero canvas:active{cursor:grabbing}
+.chain{margin:6px -20px 18px;position:relative}.chain canvas{display:block;width:100%;height:190px}
+.chain p{margin:0 20px;font-size:13px;color:var(--mu)}
 </style>
 <script>try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver"in window)document.documentElement.classList.add("mo")}catch(e){}</script>
 </head><body>
@@ -87,7 +93,7 @@ header h1{margin-top:-70px;position:relative}
 <nav><a class="lg" href="#top" id="top"><img src="assets/brand/logo-mark.png" alt="" height="26" style="height:26px;width:auto"><span id="bn"></span></a><a class="lg" id="ign" style="font-weight:400;color:var(--mu)">Instagram ↗</a></nav>
 
 <header>
-<div class="hero"><img src="assets/brand/hero.jpg" alt="A glowing golden peptide molecule" width="1200" height="800"></div>
+<div class="hero"><img src="assets/brand/hero.jpg" alt="A glowing golden peptide molecule" width="1200" height="800"><canvas id="mol" aria-hidden="true"></canvas></div>
 <h1>Peptide skincare for <em>Indian skin.</em></h1>
 <p class="sub">Peptide-led, gentle-first, and shaped by the people who’ll use it. No brand name yet. At 10,000 followers, you choose it.</p>
 
@@ -122,6 +128,7 @@ header h1{margin-top:-70px;position:relative}
 <p class="note" style="margin-top:14px">For adults 18 and over. Your answers and email are used only to ask for your input on this brand and send updates. Never sold or shared. Reply “stop” to any email to be removed.</p></section>
 
 <section id="why"><h2>Why we’re starting with <em>peptides</em></h2>
+<figure class="chain"><canvas id="chain" aria-hidden="true"></canvas><p>A peptide is a short chain of amino acids that acts as a signal for skin cells<a class="as" href="#r9">*</a>. Illustration, not to scale.</p></figure>
 <div class="cards">
 <div class="c"><h3>Gentle first</h3><p>On deeper skin tones, irritation can leave dark marks<a class="as" href="#r5">*</a>. Peptides were well tolerated in clinical testing<a class="as" href="#r8">*</a>.</p></div>
 <div class="c"><h3>Builders, not bleach</h3><p>Peptides are signalling molecules that tell skin cells to support structure and repair<a class="as" href="#r9">*</a>.</p></div>
@@ -235,7 +242,7 @@ var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isInte
 var h=t.matches(".c")&&t.querySelector("h3");if(h&&/^\d/.test(h.textContent))setTimeout(function(){count(h)},300);
 if(t.id=="fw")setTimeout(function(){fb.style.setProperty("width",fw,"important")},50)})},{rootMargin:"0px 0px -8% 0px",threshold:.12});
 q("header h1,header .sub,.sr,.q,#fw,section h2,section>.sub,.cards>.c,.note,details,.refs,.bw,footer").forEach(function(e){io.observe(e)});
-var sp=document.getElementById("sp"),hero=document.querySelector(".hero img"),amb=q(".amb i"),fix=document.querySelector(".fix"),steps=document.querySelector(".steps"),tick=false;
+var sp=document.getElementById("sp"),hero=document.querySelector(".hero"),amb=q(".amb i"),fix=document.querySelector(".fix"),steps=document.querySelector(".steps"),tick=false;
 function frame(){tick=false;var y=scrollY,H=d.scrollHeight-innerHeight,vh=innerHeight;
 sp.style.transform="scaleX("+(H>0?y/H:0)+")";
 if(y<vh*1.2&&hero){hero.style.transform="translate3d(0,"+(y*0.38)+"px,0) scale("+(1+y*0.00035)+")";hero.style.opacity=Math.max(0,1-y/(vh*0.9))}
@@ -246,4 +253,7 @@ if(steps){var r=steps.getBoundingClientRect(),p=(vh*0.75-r.top)/r.height;steps.s
 function on(){if(!tick){tick=true;requestAnimationFrame(frame)}}
 addEventListener("scroll",on,{passive:true});addEventListener("resize",on);frame();
 }catch(e){d.classList.remove("mo")}})();
-</script></body></html>
+</script>
+<script src="assets/js/chain.js"></script>
+<script type="module" src="assets/js/molecule.js"></script>
+</body></html>
