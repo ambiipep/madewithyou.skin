@@ -60,7 +60,29 @@ header h1{margin-top:-70px;position:relative}
 .ph{display:flex;align-items:center;gap:8px}.ph b{flex:0 0 auto;padding:16px 14px;border:1.5px solid var(--ln);border-radius:16px;background:var(--bg);font-weight:600}.ph input{margin:0}
 .bw label.ck{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mu);margin:12px 0}.bw label.ck input{width:20px;height:20px;margin:2px 0 0;flex:0 0 auto;accent-color:var(--ac)}
 .bw .err{color:#ffb4a0;font-size:14px;min-height:20px;margin:6px 0 0}.bw small.fl{display:block;color:var(--mu);font-size:13px;margin:-4px 0 0}
-</style></head><body>
+
+/* MOTION: scroll effects. Off for prefers-reduced-motion (html.mo is never set). */
+.sp{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--ac);box-shadow:0 0 14px color-mix(in srgb,var(--ac) 70%,transparent);z-index:12;pointer-events:none}
+.amb{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+.amb i{position:absolute;border-radius:50%;will-change:transform;background:radial-gradient(circle,rgba(176,108,52,.30),rgba(176,108,52,0) 62%)}
+.amb i:nth-child(1){width:90vmax;height:90vmax;left:-40vmax;top:20vh}.amb i:nth-child(2){width:80vmax;height:80vmax;right:-45vmax;top:90vh;background:radial-gradient(circle,rgba(226,242,140,.07),rgba(226,242,140,0) 60%)}
+.hero{overflow:hidden}.hero img{will-change:transform;transform-origin:50% 40%}
+.mo header h1,.mo header .sub,.mo .sr,.mo .q,.mo #fw,.mo section h2,.mo section>.sub,.mo .cards>.c,.mo .note,.mo details,.mo .refs,.mo .bw,.mo footer{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.mo .in{opacity:1!important;transform:none!important}
+.mo header h1{transform:translateY(24px) scale(.97);filter:blur(6px);transition-property:opacity,transform,filter;transition-duration:1.2s}.mo header h1.in{filter:none}
+.mo .cards>.c{transform:translateY(40px) scale(.96)}
+.mo h1 em,.mo h2 em{background:linear-gradient(var(--ac),var(--ac)) 0 96%/0 3px no-repeat;transition:background-size 1.1s cubic-bezier(.6,0,.2,1) .45s}.mo .in em{background-size:100% 3px}
+.mo .sr .pc{opacity:0;transform:translateX(60px);transition:opacity .7s,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(.25s + var(--i,0)*90ms)}.mo .sr.in .pc{opacity:1;transform:none}
+.mo .c .n{transform:scale(0);transition:transform .6s cubic-bezier(.3,1.6,.5,1) .35s}.mo .c.in .n{transform:none}
+.steps{position:relative}.steps::before{content:"";position:absolute;left:37px;top:30px;bottom:30px;width:2px;background:var(--ac);opacity:.55;transform-origin:50% 0;transform:scaleY(var(--sp,1))}
+.mo .steps::before{transform:scaleY(var(--sp,0))}.steps .c{position:relative}
+.c{transition:border-color .3s}.c:hover{border-color:color-mix(in srgb,var(--ac) 45%,var(--ln))}
+.mo #fb{width:2%!important;transition:width 1.8s cubic-bezier(.2,.7,.2,1) .3s}
+.mo .fix{transform:translateY(110%);transition:transform .5s cubic-bezier(.2,.7,.2,1)}.mo .fix.up{transform:none}
+</style>
+<script>try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver"in window)document.documentElement.classList.add("mo")}catch(e){}</script>
+</head><body>
+<div class="sp" id="sp" aria-hidden="true"></div><div class="amb" aria-hidden="true"><i></i><i></i></div>
 <div class="w">
 <nav><a class="lg" href="#top" id="top"><img src="assets/brand/logo-mark.png" alt="" height="26" style="height:26px;width:auto"><span id="bn"></span></a><a class="lg" id="ign" style="font-weight:400;color:var(--mu)">Instagram ↗</a></nav>
 
@@ -91,7 +113,7 @@ header h1{margin-top:-70px;position:relative}
 <div class="scr" id="done"><div class="step">Thank you</div><h2>You’re in. 🧬</h2><p class="sub" id="dm" style="margin:0 0 16px"></p><a class="btn a" id="ig2" target="_blank" rel="noopener">Follow on Instagram</a></div>
 </div>
 
-<div style="margin-top:26px"><div class="prog"><b style="color:var(--tx)" id="fc"></b><span>vote on the name at 10,000</span></div><div class="bar"><i id="fb"></i></div></div>
+<div id="fw" style="margin-top:26px"><div class="prog"><b style="color:var(--tx)" id="fc"></b><span>vote on the name at 10,000</span></div><div class="bar"><i id="fb"></i></div></div>
 </header>
 
 <section id="build"><h2>Let’s build it <em>together.</em></h2>
@@ -111,7 +133,7 @@ header h1{margin-top:-70px;position:relative}
 <div class="c"><h3>Lighter-skin bias</h3><p>Dermatology trials and guidelines have largely been developed in lighter skin tones<a class="as" href="#r2">*</a>.</p></div></div></section>
 
 <section><h2>How we’re building it, <em>together</em></h2>
-<div class="cards">
+<div class="cards steps">
 <div class="c"><div class="n">1</div><h3>Listen</h3><p>You tell us your concerns, climate and routine.</p></div>
 <div class="c"><div class="n">2</div><h3>Co-create</h3><p>You vote on textures, fragrance, packaging and price.</p></div>
 <div class="c"><div class="n">3</div><h3>Learn together</h3><p>Dermatologist Q&amp;As and honest ingredient explainers.</p></div>
@@ -198,4 +220,30 @@ if(k=="list"){data.email=$("em").value.trim();if(!/^\S+@\S+\.\S+$/.test(data.ema
 if(C.FORM_URL){try{fetch(C.FORM_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify(data)})}catch(x){}}
 
 $("dm").textContent=msg+" Follow along so you don’t miss the vote.";show("done")});
+</script>
+<script>
+/* MOTION: separate script so an error above can't leave content hidden */
+(function(){var d=document.documentElement;if(!d.classList.contains("mo"))return;
+try{var q=function(s){return [].slice.call(document.querySelectorAll(s))};
+q(".cards").forEach(function(g){[].forEach.call(g.children,function(c,i){c.style.setProperty("--d",(i*0.12)+"s")})});
+q("header .sub").forEach(function(e){e.style.setProperty("--d",".25s")});q(".sr").forEach(function(e){e.style.setProperty("--d",".4s")});
+q(".q").forEach(function(e){e.style.setProperty("--d",".55s")});q("#fw").forEach(function(e){e.style.setProperty("--d",".65s")});
+q(".pc").forEach(function(e,i){e.style.setProperty("--i",i)});
+function count(h){var m=h.textContent.match(/^(\d+)(.*)$/);if(!m)return;var n=+m[1],t0=null;(function f(t){t0=t0||t;var k=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-k,3);h.textContent=Math.round(n*e)+m[2];if(k<1)requestAnimationFrame(f)})(performance.now())}
+var fb=document.getElementById("fb"),fw=fb.style.width;
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;var t=x.target;t.classList.add("in");io.unobserve(t);
+var h=t.matches(".c")&&t.querySelector("h3");if(h&&/^\d/.test(h.textContent))setTimeout(function(){count(h)},300);
+if(t.id=="fw")setTimeout(function(){fb.style.setProperty("width",fw,"important")},50)})},{rootMargin:"0px 0px -8% 0px",threshold:.12});
+q("header h1,header .sub,.sr,.q,#fw,section h2,section>.sub,.cards>.c,.note,details,.refs,.bw,footer").forEach(function(e){io.observe(e)});
+var sp=document.getElementById("sp"),hero=document.querySelector(".hero img"),amb=q(".amb i"),fix=document.querySelector(".fix"),steps=document.querySelector(".steps"),tick=false;
+function frame(){tick=false;var y=scrollY,H=d.scrollHeight-innerHeight,vh=innerHeight;
+sp.style.transform="scaleX("+(H>0?y/H:0)+")";
+if(y<vh*1.2&&hero){hero.style.transform="translate3d(0,"+(y*0.38)+"px,0) scale("+(1+y*0.00035)+")";hero.style.opacity=Math.max(0,1-y/(vh*0.9))}
+if(amb[0])amb[0].style.transform="translate3d("+(Math.sin(y/900)*6)+"vmax,"+(-y*0.12)+"px,0)";
+if(amb[1])amb[1].style.transform="translate3d("+(Math.cos(y/700)*-5)+"vmax,"+(-y*0.22)+"px,0)";
+if(fix)fix.classList.toggle("up",y>vh*0.45||H<40);
+if(steps){var r=steps.getBoundingClientRect(),p=(vh*0.75-r.top)/r.height;steps.style.setProperty("--sp",Math.max(0,Math.min(1,p)).toFixed(3))}}
+function on(){if(!tick){tick=true;requestAnimationFrame(frame)}}
+addEventListener("scroll",on,{passive:true});addEventListener("resize",on);frame();
+}catch(e){d.classList.remove("mo")}})();
 </script></body></html>
