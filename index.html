@@ -100,6 +100,9 @@ header h1{margin-top:-70px;position:relative}
 <div class="sr" aria-labelledby="srt"><div class="srh"><div><div class="step" id="srt">Skin, decoded · the series</div><span class="live" id="srl"><i></i>New part daily</span></div><span id="src"></span></div>
 <div class="strip" id="strip" role="list"></div></div>
 
+<div class="sr" aria-labelledby="prt"><div class="srh"><div><div class="step" id="prt">Peptides, decoded · what’s coming</div><span class="live" id="prl"><i></i>New post daily</span></div><span id="prc"></span></div>
+<div class="strip" id="pstrip" role="list"></div></div>
+
 <div class="q" id="quiz">
 <div class="scr on" id="s0"><div class="step">Start here</div><h2>What brings you here?</h2>
 <button class="opt" data-go="follow">I want to follow the build <span>→</span></button>
@@ -179,13 +182,39 @@ var S=[
 {n:5,t:"Is brown skin really “sensitive”?",at:"2026-12-07T11:00",img:"assets/series/part5.jpg",alt:"Skin, decoded Part 5 cover: a tall glass slab of layered skin under a single beam of light",url:"https://www.instagram.com/p/DgrQedrkU6l/"},
 {n:6,t:"The mattress under your skin",at:"2026-12-08T11:00",img:"assets/series/part6.jpg",alt:"Skin, decoded Part 6 cover: a gold X-ray style cutaway of skin showing hairs, blood vessels, wavy collagen and fat cells",url:"https://www.instagram.com/p/Dgt3QveDpA1/"},
 {n:7,t:"Where peptides come in",at:"2026-12-09T11:00",img:"assets/series/part7.jpg",alt:"Skin, decoded Part 7 cover: two glowing translucent blue skin cells with a stream of small cyan molecules passing between them",url:"https://www.instagram.com/p/DgwkBe5ofv-/"}];
-(function(){var now=Date.now(),live=0,first=null,el=$("strip");
-S.forEach(function(p){var ts=Date.parse(p.at+":00+05:30"),on=now>=ts&&p.img,a=document.createElement(on?"a":"div");a.className="pc"+(on?"":" lk");a.setAttribute("role","listitem");
-var d=new Date(ts).toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short",timeZone:"Asia/Kolkata"});
-if(on){live++;a.href=p.url||IG;a.target="_blank";a.rel="noopener";a.innerHTML='<div class="im"><img loading="lazy" width="540" height="675"></div><p><span class="tg2">Part '+p.n+'</span><em></em></p>';a.querySelector("img").src=p.img;a.querySelector("img").alt=p.alt;a.querySelector("em").textContent=p.t}
-else{if(!first)first=a;a.innerHTML='<div class="im"><div><b>'+p.n+'</b>🔒<small>Unlocks '+d+'</small></div></div><p></p>';a.setAttribute("aria-label","Part "+p.n+", coming "+d);a.querySelector("p").innerHTML='Part '+p.n+'<span></span>';a.querySelector("span").textContent="Coming soon"}
+/* PEPTIDES, DECODED: one entry per day of the 21-day series. at = IST go-live time ("YYYY-MM-DDTHH:MM") once scheduled,
+   img + url once live (the nightly tracker task fills these in). Locked cards show the title so visitors see what's coming. */
+var P=[
+{n:1,t:"Peptides aren’t one thing",at:"2026-12-11T10:45",img:"assets/series/peptides-d01.jpg",alt:"Peptides, decoded Day 1 cover: the headline “Peptide” isn’t one thing, with a chain splitting into four coloured strands",url:"https://www.instagram.com/p/Dgy9N7CDoJ1/"},
+{n:2,t:"What makes your skin spring back?",at:"2026-12-12T09:00",img:"assets/series/peptides-d02.jpg",alt:"Peptides, decoded Day 2 cover: Pinch the back of your hand. Let go. A line drawing of pinched skin",url:""},
+{n:3,t:"Five amino acids, 12 weeks: what was studied?",at:null},
+{n:4,t:"What you told us",at:null},
+{n:5,t:"The peptides that carry things",at:null},
+{n:6,t:"Why put copper in skincare?",at:null},
+{n:7,t:"What does a study actually tell you?",at:null},
+{n:8,t:"Peptides and expression lines",at:null},
+{n:9,t:"A popular peptide, questioned",at:null},
+{n:10,t:"You pick what we explain next",at:null},
+{n:11,t:"Peptides that slow the breakdown",at:null},
+{n:12,t:"The mattress under your skin, rebuilt",at:null},
+{n:13,t:"A lab result vs your face",at:null},
+{n:14,t:"Your top questions, answered",at:null},
+{n:15,t:"How far does skincare really go?",at:null},
+{n:16,t:"Does size decide what gets in?",at:null},
+{n:17,t:"Why peptides are hard to deliver",at:null},
+{n:18,t:"What you told us: your priorities",at:null},
+{n:19,t:"What a formula has to solve",at:null},
+{n:20,t:"Help shape the next chapter",at:null},
+{n:21,t:"What we know, and what we don’t yet",at:null}];
+function strip(L,sid,cid,lid,lab,showT){var now=Date.now(),live=0,el=$(sid);
+L.forEach(function(p){var ts=p.at?Date.parse(p.at+":00+05:30"):null,on=ts&&now>=ts&&p.img,a=document.createElement(on?"a":"div");a.className="pc"+(on?"":" lk");a.setAttribute("role","listitem");
+var d=ts?new Date(ts).toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short",timeZone:"Asia/Kolkata"}):"";
+if(on){live++;a.href=p.url||IG;a.target="_blank";a.rel="noopener";a.innerHTML='<div class="im"><img loading="lazy" width="540" height="675"></div><p><span class="tg2">'+lab+' '+p.n+'</span><em></em></p>';a.querySelector("img").src=p.img;a.querySelector("img").alt=p.alt;a.querySelector("em").textContent=p.t}
+else{a.innerHTML='<div class="im"><div><b>'+p.n+'</b>🔒<small>'+(d?"Unlocks "+d:"Coming soon")+'</small></div></div><p></p>';a.setAttribute("aria-label",lab+" "+p.n+(showT?", "+p.t:"")+", "+(d?"coming "+d:"coming soon"));a.querySelector("p").innerHTML=lab+' '+p.n+'<span></span>';a.querySelector("span").textContent=showT?p.t:"Coming soon"}
 el.appendChild(a)});
-$("src").textContent=live+" of "+S.length+" out";if(!live||live==S.length)$("srl").hidden=true})();
+$(cid).textContent=live+" of "+L.length+" out";if(!live||live==L.length)$(lid).hidden=true}
+strip(S,"strip","src","srl","Part",false);
+strip(P,"pstrip","prc","prl","Day",true);
 /* SURVEY: questions. type: one (tap to pick), many (pick several, max = limit), contact */
 var Q=[
 {k:"concern",type:"many",q:"What skin problem brought you here?",h:"Pick all that apply.",o:["Dark spots","Melasma","Acne","Acne marks","Uneven tone","Dullness","Dryness","Oiliness","Sensitivity or redness","Dark circles","Fine lines","Tanning","Something else"]},
