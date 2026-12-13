@@ -2,107 +2,181 @@
 <html lang="en"><head><meta charset="utf-8"><title>Peptide skincare for Indian skin | made with you</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="assets/profile/favicon.png">
-<meta property="og:title" content="Peptide skincare for Indian skin, built with you"><meta property="og:description" content="Follow the build and help name the brand at 10,000 followers."><meta property="og:type" content="website"><meta property="og:image" content="https://ambiipep.github.io/madewithyou.skin/assets/brand/og.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1a120e">
+<meta property="og:title" content="Peptide skincare for Indian skin, built with you"><meta property="og:description" content="Follow the build and help name the brand at 10,000 followers."><meta property="og:type" content="website"><meta property="og:image" content="https://ambiipep.github.io/madewithyou.skin/assets/brand/og.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#f6f1e9">
 <meta name="description" content="Peptide-led skincare for Indian skin, built with its community. Follow along and help name the brand.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
-:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
---bg:#1a120e;--card:#261b15;--tx:#f9f2e8;--mu:#bfae98;--ln:#3b2d24;--ac:#e4f38c;--onac:#1a120e;--ink:#f9f2e8;--onink:#1a120e;color-scheme:dark}
-*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 Inter,-apple-system,"Helvetica Neue",Arial,sans-serif;padding-bottom:90px}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
-.w{max-width:640px;margin:0 auto;padding:0 20px}
-nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
-.lg{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;text-decoration:none;color:var(--tx)}
-h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1.04;margin:0}
-h1{font-size:clamp(44px,12vw,68px)}h1 em,h2 em{font-style:normal;color:var(--ac)}h1,h2{font-family:'Fraunces',Georgia,serif;font-weight:700;letter-spacing:-.02em}h2{font-size:clamp(30px,8vw,40px);margin:0 0 14px}h3{font-size:19px;letter-spacing:-.01em;line-height:1.2;margin:0 0 6px}
-.sub{font-size:18px;color:var(--mu);margin:16px 0 0}
-.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:999px;padding:17px 24px;font:600 17px Inter,sans-serif;cursor:pointer;text-decoration:none;background:var(--ink);color:var(--onink)}
-.btn.o{background:transparent;color:var(--tx);border:1.5px solid var(--ln)}.btn.a{background:var(--ac);color:var(--onac)}
-.q{background:var(--card);border:1px solid var(--ln);border-radius:28px;padding:22px;margin-top:28px}
-.q h2{font-size:28px}.step{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mu);font-weight:600;margin-bottom:10px}
-.opt{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;background:var(--bg);border:1.5px solid var(--ln);border-radius:18px;padding:18px;margin-top:10px;font:600 17px Inter,sans-serif;color:var(--tx);cursor:pointer}
-.opt:hover,.opt:focus-visible{border-color:var(--tx)}.opt span{color:var(--ac);font-size:20px}
+:root{--page:#f6f1e9;--ink:#1a120e;--mu2:#74675c;--brown:#8a5434;--gold:#e9c77f;--lime:#e2f28c;--navy:#101a35;--aub:#39234d;
+--bg:#f6f1e9;--card:#fffdf9;--tx:#1a120e;--mu:#74675c;--ln:#e4dacb;--ac:#1a120e;--onac:#f9f2e8;--onink:#f9f2e8;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.55 Inter,-apple-system,"Helvetica Neue",Arial,sans-serif;padding-bottom:84px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-weight:600;letter-spacing:-.045em;line-height:1.02;margin:0}
+h1 em,h2 em,h3 em{font-style:normal;color:var(--em,var(--brown))}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}.narrow{max-width:900px;margin:0 auto;padding:0 20px}
+/* announcement + nav */
+.ann{background:var(--lime);color:var(--ink);font-size:14px;text-align:center;padding:9px 16px}.ann a{font-weight:700;text-decoration:none;background:rgba(26,18,14,.08);border-radius:999px;padding:4px 11px;margin-left:8px;white-space:nowrap}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--page) 86%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.lg{display:flex;align-items:center;gap:9px;white-space:nowrap;font-weight:700;font-size:17px;letter-spacing:-.03em;text-decoration:none;color:var(--ink)}.lg img{height:24px;width:auto;filter:brightness(0)}
+.np{display:flex;gap:8px;align-items:center}.np a{font-size:14px;font-weight:600;text-decoration:none;border-radius:999px;padding:8px 15px;background:#fff;box-shadow:0 1px 6px rgba(26,18,14,.08)}
+.np a.k{background:var(--ink);color:var(--page)}@media(max-width:520px){.np a:not(.k){display:none}}
+/* hero */
+header{padding:30px 0 0}
+header h1{font-size:clamp(40px,7.4vw,74px);max-width:13ch}
+header .lead{font-size:clamp(17px,2vw,20px);color:var(--mu2);max-width:46ch;margin:16px 0 26px}
+.tiles{display:grid;gap:8px;grid-template-columns:1fr}
+.big{position:relative;display:block;border-radius:22px;overflow:hidden;min-height:190px;text-decoration:none;color:#fff;background:#2a1d15}
+.big img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.big:hover img{transform:scale(1.04)}
+.big::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(10,8,8,.72),rgba(10,8,8,.15) 60%,transparent)}
+.big .t{position:relative;z-index:1;padding:18px 20px;font-size:21px;font-weight:600;letter-spacing:-.03em;line-height:1.15}.big .t em{font-style:normal;color:var(--gold)}
+.big .f{position:absolute;z-index:1;left:20px;right:20px;bottom:16px;display:flex;justify-content:space-between;font-size:14px;font-weight:600}
+.smalls{display:grid;gap:8px;grid-template-columns:1fr 1fr}
+.sm{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border-radius:18px;padding:14px 14px 14px 16px;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;letter-spacing:-.02em;line-height:1.2;box-shadow:0 1px 8px rgba(26,18,14,.05);transition:transform .3s}
+.sm:hover{transform:translateY(-2px)}.sm em{font-style:normal;color:var(--brown)}.sm img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.sm .ch{font-size:18px;color:var(--mu2)}
+@media(min-width:760px){.tiles{grid-template-columns:1fr 1fr}.smalls{grid-column:1/-1;grid-template-columns:repeat(4,1fr)}.big{min-height:230px}}
+#fw{margin:18px 0 0;max-width:520px}.prog{font-size:14px;color:var(--mu2);display:flex;justify-content:space-between}.bar{height:8px;background:var(--ln);border-radius:9px;overflow:hidden;margin:8px 0 6px}.bar i{display:block;height:100%;background:var(--ink);border-radius:9px}
+/* panels */
+.panel{position:relative;margin:56px 8px 0;border-radius:28px;overflow:hidden;color:#fff;padding:64px 0 54px;isolation:isolate}
+@media(min-width:760px){.panel{margin:72px 24px 0;padding:84px 0 64px}}
+.panel .bgi{position:absolute;inset:0;z-index:-1}.panel .bgi img{width:100%;height:100%;object-fit:cover}
+.panel h2{font-size:clamp(36px,6.2vw,64px)}
+.panel .lead{font-size:clamp(16px,1.8vw,19px);opacity:.78;max-width:44ch;margin:16px 0 0}
+.panel .fine{font-size:12px;opacity:.62;text-align:center;max-width:70ch;margin:26px auto 0;padding:0 20px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.pb{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 22px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid transparent;cursor:pointer}
+.pb.g{background:var(--gold);color:var(--ink)}.pb.l{background:var(--lime);color:var(--ink)}.pb.o{border-color:rgba(255,255,255,.55);color:#fff}.pb.d{background:var(--ink);color:var(--page)}
+.p-gold{background:radial-gradient(90% 60% at 50% 48%,#c89d5e 0%,#7a5630 35%,#3e2a19 70%,#2a1d14 100%)}
+.p-gold .ctr{text-align:center}.p-gold .ctr .lead{margin:16px auto 0}
+.p-gold .hero{position:relative;max-width:680px;margin:10px auto 0;aspect-ratio:3/2;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 45%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 45%,transparent 100%)}
+.p-gold .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1.4s;cursor:grab}.hero.gl canvas{opacity:1}.hero.gl img{opacity:0;transition:opacity 1.4s}
+.p-gold{--em:var(--gold)}
+.p-navy{background:var(--navy);--em:#43ddeb}
+.p-navy .bgi::after,.p-aub .bgi::after,.p-skin .bgi::after{content:"";position:absolute;inset:0}
+.p-navy .bgi::after{background:linear-gradient(180deg,rgba(16,26,53,.35),rgba(16,26,53,.55) 40%,#101a35 85%)}
+.p-skin{background:#2b1418;--em:#e8a9b7}.p-skin .bgi::after{background:linear-gradient(180deg,rgba(43,20,24,.25),rgba(43,20,24,.7) 45%,#2b1418 90%)}
+.p-aub{background:var(--aub);--em:#e8a9b7}.p-aub .bgi::after{background:linear-gradient(180deg,rgba(57,35,77,.55),#39234d 70%)}
+/* rails */
+.rh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:46px 0 14px}.rh h3{font-size:clamp(22px,2.6vw,28px)}.rh span{font-size:13px;opacity:.75}
+.rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 20px 10px;margin:0 -20px;scrollbar-width:none}.rail::-webkit-scrollbar{display:none}
+.fc{flex:0 0 78%;max-width:300px;scroll-snap-align:start;border-radius:22px;padding:16px 18px 20px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);min-height:330px;display:flex;flex-direction:column;color:#fff;text-decoration:none}
+.fc .tags{display:flex;gap:6px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.16)}
+.tag{font-size:11px;font-weight:700;border-radius:999px;padding:4px 9px;background:rgba(255,255,255,.14)}.tag.y{background:var(--lime);color:var(--ink)}
+.fc h4{font-size:24px;font-weight:600;letter-spacing:-.035em;margin:14px 0 4px}.fc p{margin:0;font-size:14px;opacity:.75;line-height:1.4}
+.fc img{width:78%;margin:auto auto 0;display:block}
+@media(min-width:760px){.fc{flex-basis:23.5%}}
+/* series strips (rendered by the main script) */
+.sr{margin-top:6px}.srh{display:none}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 20px 12px;margin:0 -20px;scrollbar-width:none}.strip::-webkit-scrollbar{display:none}
+.pc{flex:0 0 44%;max-width:230px;scroll-snap-align:start;text-decoration:none;color:#fff}
+.pc .im{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+.pc img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}.pc:hover img{transform:scale(1.04)}
+.pc.lk .im{display:grid;place-items:center;text-align:center;padding:16px;backdrop-filter:blur(8px)}
+.pc.lk .im b{display:block;font-size:44px;font-weight:600;letter-spacing:-.04em;opacity:.45}.pc.lk .im small{display:block;margin-top:6px;font-size:12px;opacity:.7}
+.pc p{margin:10px 2px 0;font-size:15px;font-weight:600;letter-spacing:-.02em;line-height:1.25}.pc p span{display:block;font-weight:400;font-size:13px;opacity:.72;margin-top:2px}.pc p em{font-style:normal}
+.pc p .tg2{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.02em;background:var(--lime);color:var(--ink);border-radius:999px;padding:3px 8px;margin-bottom:6px}
+@media(min-width:760px){.pc{flex-basis:18.5%}}
+.live{display:inline-flex;align-items:center;gap:6px}.live i{width:7px;height:7px;border-radius:50%;background:var(--lime)}
+/* community */
+.duo{display:grid;gap:10px;margin-top:30px}@media(min-width:860px){.duo{grid-template-columns:1fr 1fr}}
+.q,.steps{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:22px;--bg:rgba(255,255,255,.06);--card:transparent;--tx:#fff;--mu:rgba(255,255,255,.7);--ln:rgba(255,255,255,.22);--ac:var(--lime);--onac:var(--ink);--ink:#f9f2e8;--onink:#1a120e;color:#fff}
+.q h2{font-size:30px;margin:0 0 6px}.step{font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.7;font-weight:600;margin-bottom:10px}
+.opt{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;background:var(--bg);border:1.5px solid var(--ln);border-radius:16px;padding:16px;margin-top:9px;font:600 16px Inter,sans-serif;color:var(--tx);cursor:pointer;text-decoration:none}
+.opt:hover{border-color:var(--tx)}.opt span{color:var(--ac);font-size:19px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.chip{border:1.5px solid var(--ln);background:var(--bg);color:var(--tx);border-radius:999px;padding:10px 16px;font:600 15px Inter,sans-serif;cursor:pointer}.chip.on{background:var(--ink);color:var(--onink);border-color:var(--ink)}
-input{width:100%;padding:16px;border-radius:16px;border:1.5px solid var(--ln);background:var(--bg);color:var(--tx);font:400 17px Inter,sans-serif;margin:12px 0}
+input{width:100%;padding:15px;border-radius:14px;border:1.5px solid var(--ln);background:var(--bg);color:var(--tx);font:400 16px Inter,sans-serif;margin:12px 0}
 .back{background:none;border:0;color:var(--mu);font:600 14px Inter,sans-serif;cursor:pointer;padding:0 0 12px}
-.scr{display:none}.scr.on{display:block}
-.bar{height:10px;background:var(--ln);border-radius:9px;overflow:hidden;margin:10px 0 6px}.bar i{display:block;height:100%;background:var(--ac);border-radius:9px}
-.prog{font-size:14px;color:var(--mu);display:flex;justify-content:space-between}
-section{padding:54px 0 0}.cards{display:grid;gap:12px}.c{background:var(--card);border:1px solid var(--ln);border-radius:22px;padding:20px}.c p{margin:0;color:var(--mu);font-size:15px}
-.n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ac);color:var(--onac);font-weight:800;margin-bottom:10px}
-a.as{color:var(--ac);font-weight:800;text-decoration:none;vertical-align:super;font-size:.75em}
-.note{border-left:3px solid var(--ac);padding:2px 0 2px 14px;color:var(--mu);margin-top:16px;font-size:15px}
-details{border-bottom:1px solid var(--ln);padding:16px 0}summary{font-weight:600;font-size:17px;cursor:pointer}details p{color:var(--mu);margin:10px 0 0}
-.refs{font-size:13px;color:var(--mu);padding-left:18px}.refs li{margin:8px 0}.refs a{color:var(--ac);word-break:break-all}.refs li:target{background:color-mix(in srgb,var(--ac) 18%,transparent)}
-footer{padding:50px 0 20px;font-size:13px;color:var(--mu)}
-.fix{position:fixed;left:0;right:0;bottom:0;padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--ln);z-index:9}.fix .btn{max-width:600px;margin:0 auto}
-.hero{margin:0 -20px;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}.hero img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
-header h1{margin-top:-70px;position:relative}
+.scr{display:none}.scr.on{display:block}.sub{color:var(--mu)}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:999px;padding:16px 24px;font:600 16px Inter,sans-serif;cursor:pointer;text-decoration:none;background:var(--ink);color:var(--onink)}.btn.a{background:var(--ac);color:var(--onac)}
+.steps h3{font-size:28px;margin:0 0 16px}.stp{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid rgba(255,255,255,.14)}
+.stp b{flex:0 0 34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:#1a120e;font-size:15px}
+.stp h4{margin:0;font-size:18px;letter-spacing:-.02em;font-weight:600}.stp p{margin:2px 0 0;font-size:14px;opacity:.72}
+.steps #fw .prog{color:rgba(255,255,255,.75)}.steps #fw .bar{background:rgba(255,255,255,.18)}.steps #fw .bar i{background:var(--lime)}
+/* light sections */
+section.l{padding:72px 0 0}section.l h2{font-size:clamp(34px,5.4vw,56px);margin:0 0 14px}
+section.l .lead{font-size:18px;color:var(--mu2);max-width:50ch;margin:0 0 22px}
+.bw{background:#fff;border-radius:26px;padding:22px;box-shadow:0 2px 18px rgba(26,18,14,.06);max-width:640px}
+.bw .bar{margin:0 0 18px}.bw .bar i{background:var(--ink)}.bw h3{font-size:24px;letter-spacing:-.03em;line-height:1.15;margin:0 0 6px}.bw .hint{color:var(--mu2);font-size:14px;margin:0 0 6px}
+.bw .opt{font-size:16px;padding:15px 16px;--bg:#faf6ef;--ln:#e4dacb;--tx:#1a120e}.bw .opt span{color:var(--brown)}.bw .opt.on{border-color:var(--ink);background:#f1e9dc}
+.bw .nav{display:flex;gap:10px;margin-top:16px}.bw .nav .btn{flex:1}.bw .btn.a{background:var(--ink);color:#fff}
+.bw input{--bg:#faf6ef;--ln:#e4dacb;--tx:#1a120e}.bw label.ck{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mu2);margin:12px 0}.bw label.ck input{width:20px;height:20px;margin:2px 0 0;flex:0 0 auto;accent-color:var(--ink)}
+.bw .err{color:#b4442a;font-size:14px;min-height:20px;margin:6px 0 0}.bw .back{color:var(--mu2)}
+.note{border-left:3px solid var(--brown);padding:2px 0 2px 14px;color:var(--mu2);margin-top:16px;font-size:15px;max-width:70ch}
+.cards{display:grid;gap:10px}@media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr)}.cards.two{grid-template-columns:1fr 1fr}}
+.c{background:#fff;border-radius:22px;padding:22px;box-shadow:0 1px 10px rgba(26,18,14,.05)}.c h3{font-size:22px;margin:0 0 8px}.c p{margin:0;color:var(--mu2);font-size:15px}
+a.as{color:var(--brown);font-weight:800;text-decoration:none;vertical-align:super;font-size:.75em}.panel a.as{color:var(--em)}
+.chain{margin:6px -20px 18px;position:relative}.chain canvas{display:block;width:100%;height:190px}.chain p{margin:0 20px;font-size:13px;color:var(--mu2)}
+details{border-bottom:1px solid var(--ln);padding:18px 0}summary{font-weight:600;font-size:18px;letter-spacing:-.02em;cursor:pointer}details p{color:var(--mu2);margin:10px 0 0}
+.refs{font-size:13px;color:var(--mu2);padding-left:18px}.refs li{margin:8px 0}.refs a{color:var(--brown);word-break:break-all}
+footer{padding:56px 0 24px;font-size:13px;color:var(--mu2)}
+.fix{position:fixed;left:0;right:0;bottom:0;padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));z-index:19;pointer-events:none}.fix .btn{max-width:420px;margin:0 auto;pointer-events:auto;background:var(--ink);color:#fff;box-shadow:0 8px 30px rgba(26,18,14,.25)}
 [hidden]{display:none!important}
-.sr{margin:40px -20px 0}.srh{display:flex;align-items:baseline;justify-content:space-between;padding:0 20px 12px}.srh .step{margin:0}.srh span{font-size:13px;color:var(--mu)}
-.live{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--ac);letter-spacing:.08em;text-transform:uppercase}.live i{width:7px;height:7px;border-radius:50%;background:var(--ac);animation:pl 1.8s infinite}
-@keyframes pl{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ac) 60%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
-.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;padding:2px 20px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.strip::-webkit-scrollbar{display:none}
-.pc{flex:0 0 46%;max-width:220px;scroll-snap-align:start;text-decoration:none;color:var(--tx)}
-.pc .im{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:var(--card)}
-.pc img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s}.pc:hover img{transform:scale(1.03)}
-.pc .tg{position:absolute;left:10px;top:10px;background:var(--ac);color:var(--onac);font-size:11px;font-weight:800;border-radius:999px;padding:4px 9px}
-.pc.lk .im{display:grid;place-items:center;text-align:center;padding:16px;background:radial-gradient(circle at 50% 35%,#3a2618,var(--card) 70%)}
-.pc.lk .im b{display:block;font:700 40px 'Fraunces',Georgia,serif;color:color-mix(in srgb,var(--tx) 30%,transparent)}.pc.lk .im small{display:block;margin-top:8px;font-size:12px;color:var(--mu)}
-.pc p{margin:8px 2px 0;font-size:14px;font-weight:600;line-height:1.3}.pc p span{display:block;font-weight:400;font-size:13px;color:var(--mu)}.pc p em{font-style:normal}.pc p .tg2{color:var(--ac);font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
-@media (min-width:600px){.pc{flex-basis:30%}}
-@media (prefers-reduced-motion:reduce){.live i{animation:none}.pc img{transition:none}}
-.bw{background:var(--card);border:1px solid var(--ln);border-radius:28px;padding:22px}
-.bw .bar{margin:0 0 18px}.bw h3{font:700 24px/1.15 'Fraunces',Georgia,serif;letter-spacing:-.01em;margin:0 0 6px}.bw .hint{color:var(--mu);font-size:14px;margin:0 0 6px}
-.bw .opt{font-size:16px;padding:15px 16px}.bw .opt.on{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 12%,var(--bg))}.bw .opt.on span{color:var(--ac)}
-.bw .nav{display:flex;gap:10px;margin-top:16px}.bw .nav .btn{flex:1}.bw .nav .back{flex:0 0 auto;padding:0 8px}
-.ph{display:flex;align-items:center;gap:8px}.ph b{flex:0 0 auto;padding:16px 14px;border:1.5px solid var(--ln);border-radius:16px;background:var(--bg);font-weight:600}.ph input{margin:0}
-.bw label.ck{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mu);margin:12px 0}.bw label.ck input{width:20px;height:20px;margin:2px 0 0;flex:0 0 auto;accent-color:var(--ac)}
-.bw .err{color:#ffb4a0;font-size:14px;min-height:20px;margin:6px 0 0}.bw small.fl{display:block;color:var(--mu);font-size:13px;margin:-4px 0 0}
-
-/* MOTION: scroll effects. Off for prefers-reduced-motion (html.mo is never set). */
-.sp{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--ac);box-shadow:0 0 14px color-mix(in srgb,var(--ac) 70%,transparent);z-index:12;pointer-events:none}
-.amb{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
-.amb i{position:absolute;border-radius:50%;will-change:transform;background:radial-gradient(circle,rgba(176,108,52,.30),rgba(176,108,52,0) 62%)}
-.amb i:nth-child(1){width:90vmax;height:90vmax;left:-40vmax;top:20vh}.amb i:nth-child(2){width:80vmax;height:80vmax;right:-45vmax;top:90vh;background:radial-gradient(circle,rgba(226,242,140,.07),rgba(226,242,140,0) 60%)}
-.hero{overflow:hidden}.hero img{will-change:transform;transform-origin:50% 40%}
-.mo header h1,.mo header .sub,.mo .sr,.mo .q,.mo #fw,.mo section h2,.mo section>.sub,.mo .cards>.c,.mo .note,.mo details,.mo .refs,.mo .bw,.mo footer{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
-.mo .in{opacity:1!important;transform:none!important}
-.mo header h1{transform:translateY(24px) scale(.97);filter:blur(6px);transition-property:opacity,transform,filter;transition-duration:1.2s}.mo header h1.in{filter:none}
-.mo .cards>.c{transform:translateY(40px) scale(.96)}
-.mo h1 em,.mo h2 em{background:linear-gradient(var(--ac),var(--ac)) 0 96%/0 3px no-repeat;transition:background-size 1.1s cubic-bezier(.6,0,.2,1) .45s}.mo .in em{background-size:100% 3px}
-.mo .sr .pc{opacity:0;transform:translateX(60px);transition:opacity .7s,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(.25s + var(--i,0)*90ms)}.mo .sr.in .pc{opacity:1;transform:none}
-.mo .c .n{transform:scale(0);transition:transform .6s cubic-bezier(.3,1.6,.5,1) .35s}.mo .c.in .n{transform:none}
-.steps{position:relative}.steps::before{content:"";position:absolute;left:37px;top:30px;bottom:30px;width:2px;background:var(--ac);opacity:.55;transform-origin:50% 0;transform:scaleY(var(--sp,1))}
-.mo .steps::before{transform:scaleY(var(--sp,0))}.steps .c{position:relative}
-.c{transition:border-color .3s}.c:hover{border-color:color-mix(in srgb,var(--ac) 45%,var(--ln))}
-.mo #fb{width:2%!important;transition:width 1.8s cubic-bezier(.2,.7,.2,1) .3s}
-.mo .fix{transform:translateY(110%);transition:transform .5s cubic-bezier(.2,.7,.2,1)}.mo .fix.up{transform:none}
-
-/* LIVE GRAPHICS */
-.hero{position:relative;touch-action:pan-y;transform-origin:50% 30%}.hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1.4s ease;cursor:grab}
-.hero.gl canvas{opacity:1}.hero.gl img{opacity:0;transition:opacity 1.4s ease}.hero canvas:active{cursor:grabbing}
-.chain{margin:6px -20px 18px;position:relative}.chain canvas{display:block;width:100%;height:190px}
-.chain p{margin:0 20px;font-size:13px;color:var(--mu)}
+.sp{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--brown);z-index:30;pointer-events:none}
+/* motion */
+.mo .rv{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.mo .rv.in{opacity:1;transform:none}
+.mo .panel{transform:scale(.97);transition:transform 1s cubic-bezier(.2,.7,.2,1)}.mo .panel.in{transform:none}
+.mo .rail>*,.mo .strip>*{opacity:0;transform:translateX(50px);transition:opacity .7s,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(.15s + var(--i,0)*80ms)}
+.mo .in .rail>*,.mo .in .strip>*{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <script>try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver"in window)document.documentElement.classList.add("mo")}catch(e){}</script>
 </head><body>
-<div class="sp" id="sp" aria-hidden="true"></div><div class="amb" aria-hidden="true"><i></i><i></i></div>
-<div class="w">
-<nav><a class="lg" href="#top" id="top"><img src="assets/brand/logo-mark.png" alt="" height="26" style="height:26px;width:auto"><span id="bn"></span></a><a class="lg" id="ign" style="font-weight:400;color:var(--mu)">Instagram ↗</a></nav>
+<div class="sp" id="sp" aria-hidden="true"></div>
+<div class="ann">Peptides, decoded: a new science post every day <a href="#decoded">Start with Day 1 →</a></div>
+<nav><div class="wrap"><a class="lg" href="#top" id="top"><img src="assets/brand/logo-mark.png" alt="" height="24"><span id="bn"></span></a>
+<div class="np"><a href="#build">Help build it</a><a class="k" id="ign" target="_blank" rel="noopener">Instagram</a></div></div></nav>
 
-<header>
+<header><div class="wrap">
+<h1 class="rv">Skincare that starts <em>with you.</em></h1>
+<p class="lead rv">Peptide-led skincare for Indian skin, built with its community. No product yet and no brand name: at 10,000 followers, you choose it.</p>
+<div class="tiles rv">
+<a class="big" href="#decoded"><img src="assets/web/tile-chain.jpg" alt=""><div class="t">Learn the science,<br><em>one post a day</em></div><div class="f"><span>Peptides, decoded</span><span>›</span></div></a>
+<a class="big" href="#build"><img src="assets/web/tile-cells.jpg" alt=""><div class="t">Tell us what<br><em>your skin needs</em></div><div class="f"><span>2-minute survey</span><span>›</span></div></a>
+<div class="smalls">
+<a class="sm" href="#skin"><span>Skin, <em>decoded</em></span><img src="assets/web/th-collagen.jpg" alt=""></a>
+<a class="sm" href="#families"><span>Four peptide <em>jobs</em></span><img src="assets/web/th-chain.jpg" alt=""></a>
+<a class="sm" href="#join"><span>Help <em>name it</em></span><img src="assets/web/th-cells.jpg" alt=""></a>
+<a class="sm" href="#why"><span>Why <em>peptides?</em></span><img src="assets/web/th-receptor.jpg" alt=""></a>
+</div></div>
+</div></header>
+
+<div class="panel p-gold" id="decoded"><div class="wrap">
+<div class="ctr"><h2 class="rv">One molecule family.<br><em>The whole brand.</em></h2>
 <div class="hero"><img src="assets/brand/hero.jpg" alt="A glowing golden peptide molecule" width="1200" height="800"><canvas id="mol" aria-hidden="true"></canvas></div>
-<h1>Peptide skincare for <em>Indian skin.</em></h1>
-<p class="sub">Peptide-led, gentle-first, and shaped by the people who’ll use it. No brand name yet. At 10,000 followers, you choose it.</p>
+<p class="lead rv">Peptides are short chains of amino acids that act as signals for skin cells<a class="as" href="#r9">*</a>. For 21 days we’re decoding them, one plain-English post at a time.</p>
+<div class="btns rv" style="justify-content:center"><a class="pb g" href="#pstrip">See what’s coming</a><a class="pb o" id="ig1b" target="_blank" rel="noopener">Follow the series</a></div></div>
+<div class="rh"><h3>Peptides, decoded</h3><span><span class="live" id="prl"><i></i></span> <span id="prc"></span></span></div>
+<div class="sr"><div class="strip" id="pstrip" role="list"></div></div>
+<p class="fine">Educational content, not medical advice. There’s no product yet and nothing here is for sale.</p>
+</div></div>
 
-<div class="sr" aria-labelledby="srt"><div class="srh"><div><div class="step" id="srt">Skin, decoded · the series</div><span class="live" id="srl"><i></i>New part daily</span></div><span id="src"></span></div>
-<div class="strip" id="strip" role="list"></div></div>
+<div class="panel p-navy" id="families"><div class="bgi"><img src="assets/web/panel-fibroblast.jpg" alt=""></div><div class="wrap">
+<h2 class="rv">Four families.<br><em>Four different jobs.</em></h2>
+<p class="lead rv">“Peptide” on a label isn’t one ingredient. Researchers group skincare peptides by how they’re proposed to work<a class="as" href="#r9">*</a>.</p>
+<div class="btns rv"><a class="pb l" href="#decoded">Start the series</a><a class="pb o" href="#why">Why peptides?</a></div>
+<div class="rh"><h3>The four groups</h3><span>3D and line art made by us</span></div>
+<div class="rail">
+<div class="fc"><div class="tags"><span class="tag y">Part 1</span><span class="tag">Live</span></div><h4>Signal</h4><p>Designed to resemble the messages that tell skin cells to build.</p><img src="assets/web/fam1.png" alt=""></div>
+<div class="fc"><div class="tags"><span class="tag y">Part 2</span><span class="tag">Coming soon</span></div><h4>Carrier</h4><p>Carry a passenger, like copper, to where it’s used.</p><img src="assets/web/fam2.png" alt=""></div>
+<div class="fc"><div class="tags"><span class="tag y">Part 3</span><span class="tag">Coming soon</span></div><h4>Neurotransmitter-inhibitor</h4><p>Studied for the signals linked to expression lines.</p><img src="assets/web/fam3.png" alt=""></div>
+<div class="fc"><div class="tags"><span class="tag y">Part 4</span><span class="tag">Coming soon</span></div><h4>Enzyme-inhibitor</h4><p>Studied for the enzymes that break skin’s support network down.</p><img src="assets/web/fam4.png" alt=""></div>
+</div>
+<p class="fine">A group describes how a peptide is proposed to work, not how well any product works. Educational content, not medical advice.</p>
+</div></div>
 
-<div class="sr" aria-labelledby="prt"><div class="srh"><div><div class="step" id="prt">Peptides, decoded · what’s coming</div><span class="live" id="prl"><i></i>New post daily</span></div><span id="prc"></span></div>
-<div class="strip" id="pstrip" role="list"></div></div>
+<div class="panel p-skin" id="skin"><div class="bgi"><img src="assets/web/panel-collagen.jpg" alt=""></div><div class="wrap">
+<h2 class="rv">Your skin,<br><em>decoded.</em></h2>
+<p class="lead rv">Seven parts, from the dead top layer to the springy mattress underneath and how skin cells talk.</p>
+<div class="rh"><h3>Skin, decoded</h3><span><span class="live" id="srl"><i></i></span> <span id="src"></span></span></div>
+<div class="sr"><div class="strip" id="strip" role="list"></div></div>
+</div></div>
 
+<div class="panel p-aub" id="join"><div class="bgi"><img src="assets/web/panel-receptor.jpg" alt=""></div><div class="wrap">
+<h2 class="rv">Built with you.<br><em>Named by you.</em></h2>
+<div class="duo">
 <div class="q" id="quiz">
 <div class="scr on" id="s0"><div class="step">Start here</div><h2>What brings you here?</h2>
 <button class="opt" data-go="follow">I want to follow the build <span>→</span></button>
@@ -122,40 +196,39 @@ header h1{margin-top:-70px;position:relative}
 <div class="scr" id="done"><div class="step">Thank you</div><h2>You’re in. 🧬</h2><p class="sub" id="dm" style="margin:0 0 16px"></p><a class="btn a" id="ig2" target="_blank" rel="noopener">Follow on Instagram</a></div>
 </div>
 
-<div id="fw" style="margin-top:26px"><div class="prog"><b style="color:var(--tx)" id="fc"></b><span>vote on the name at 10,000</span></div><div class="bar"><i id="fb"></i></div></div>
-</header>
+<div class="steps"><h3>How we’re building it</h3>
+<div class="stp"><b>1</b><div><h4>Listen</h4><p>You tell us your concerns, climate and routine.</p></div></div>
+<div class="stp"><b>2</b><div><h4>Explain</h4><p>We decode the science in plain words, with sources.</p></div></div>
+<div class="stp"><b>3</b><div><h4>Co-create</h4><p>You vote on textures, fragrance, packaging and price.</p></div></div>
+<div class="stp"><b>4</b><div><h4>Name it</h4><p>At 10,000 followers, you vote on the brand name.</p></div></div>
+<div id="fw"><div class="prog"><b id="fc"></b><span>name vote at 10,000</span></div><div class="bar"><i id="fb"></i></div></div>
+</div></div>
+</div></div>
 
-<section id="build"><h2>Let’s build it <em>together.</em></h2>
-<p class="sub" style="margin:0 0 18px">Quick taps, about two minutes. Your answers shape what we make first, and who we make it for.</p>
-<div class="bw" id="bw"><div class="prog"><span id="bq"></span><span id="bp"></span></div><div class="bar"><i id="bb" style="width:2%"></i></div><div id="bs"></div><p class="err" id="be" aria-live="polite"></p><div class="nav"><button class="back" id="bk">← Back</button><button class="btn a" id="bn2">Next</button></div></div>
-<p class="note" style="margin-top:14px">For adults 18 and over. Your answers and email are used only to ask for your input on this brand and send updates. Never sold or shared. Reply “stop” to any email to be removed.</p></section>
+<div class="narrow">
+<section class="l" id="build"><h2 class="rv">Let’s build it <em>together.</em></h2>
+<p class="lead rv">Quick taps, about two minutes. Your answers shape what we make first, and who we make it for.</p>
+<div class="bw rv" id="bw"><div class="prog"><span id="bq"></span><span id="bp"></span></div><div class="bar"><i id="bb" style="width:2%"></i></div><div id="bs"></div><p class="err" id="be" aria-live="polite"></p><div class="nav"><button class="back" id="bk">← Back</button><button class="btn a" id="bn2">Next</button></div></div>
+<p class="note">For adults 18 and over. Your answers and email are used only to ask for your input on this brand and send updates. Never sold or shared. Reply “stop” to any email to be removed.</p></section>
 
-<section id="why"><h2>Why we’re starting with <em>peptides</em></h2>
+<section class="l" id="why"><h2 class="rv">Why we’re starting with <em>peptides</em></h2>
 <figure class="chain"><canvas id="chain" aria-hidden="true"></canvas><p>A peptide is a short chain of amino acids that acts as a signal for skin cells<a class="as" href="#r9">*</a>. Illustration, not to scale.</p></figure>
 <div class="cards">
-<div class="c"><h3>Gentle first</h3><p>On deeper skin tones, irritation can leave dark marks<a class="as" href="#r5">*</a>. Peptides were well tolerated in clinical testing<a class="as" href="#r8">*</a>.</p></div>
-<div class="c"><h3>Builders, not bleach</h3><p>Peptides are signalling molecules that tell skin cells to support structure and repair<a class="as" href="#r9">*</a>.</p></div>
-<div class="c"><h3>Paired with proven partners</h3><p>We plan to combine peptides with niacinamide, which improved melasma in a randomized trial<a class="as" href="#r7">*</a>, and daily sunscreen.</p></div></div>
+<div class="c rv"><h3>Gentle first</h3><p>On deeper skin tones, irritation can leave dark marks<a class="as" href="#r5">*</a>. Peptides were well tolerated in clinical testing<a class="as" href="#r8">*</a>.</p></div>
+<div class="c rv"><h3>Builders, not bleach</h3><p>Peptides are signalling molecules that tell skin cells to support structure and repair<a class="as" href="#r9">*</a>.</p></div>
+<div class="c rv"><h3>Paired with proven partners</h3><p>We plan to combine peptides with niacinamide, which improved melasma in a randomized trial<a class="as" href="#r7">*</a>, and daily sunscreen.</p></div></div>
 <div class="note"><b>What we won’t claim:</b> peptides aren’t proven to beat retinoids or niacinamide for pigmentation, and results take weeks. Most peptide trials were in lighter skin<a class="as" href="#r8">*</a>. We want to help change that, with you.</div></section>
 
-<section><h2>The gap we’re closing</h2>
-<div class="cards"><div class="c"><h3>80%+</h3><p>of women in a four-city Indian study showed uneven skin colour on the face<a class="as" href="#r1">*</a>.</p></div>
-<div class="c"><h3>Lighter-skin bias</h3><p>Dermatology trials and guidelines have largely been developed in lighter skin tones<a class="as" href="#r2">*</a>.</p></div></div></section>
+<section class="l"><h2 class="rv">The gap we’re closing</h2>
+<div class="cards two"><div class="c rv"><h3>80%+</h3><p>of women in a four-city Indian study showed uneven skin colour on the face<a class="as" href="#r1">*</a>.</p></div>
+<div class="c rv"><h3>Lighter-skin bias</h3><p>Dermatology trials and guidelines have largely been developed in lighter skin tones<a class="as" href="#r2">*</a>.</p></div></div></section>
 
-<section><h2>How we’re building it, <em>together</em></h2>
-<div class="cards steps">
-<div class="c"><div class="n">1</div><h3>Listen</h3><p>You tell us your concerns, climate and routine.</p></div>
-<div class="c"><div class="n">2</div><h3>Co-create</h3><p>You vote on textures, fragrance, packaging and price.</p></div>
-<div class="c"><div class="n">3</div><h3>Learn together</h3><p>Dermatologist Q&amp;As and honest ingredient explainers.</p></div>
-<div class="c"><div class="n">4</div><h3>Name it</h3><p>At 10,000 followers, you vote on the brand name.</p></div></div></section>
-
-<section><h2>Questions</h2>
+<section class="l"><h2 class="rv">Questions</h2>
 <details><summary>Is this a medical treatment?</summary><p>No. We’re building topical, cosmetic skincare. It isn’t an injectable or a drug, and it doesn’t replace advice from a dermatologist.</p></details>
 <details><summary>Do peptides actually work?</summary><p>In a 12-week double-blind trial, a peptide moisturizer improved the look of fine lines and was well tolerated<a class="as" href="#r8">*</a>. Effects are gradual and modest, and evidence in Indian skin is limited. That’s why we’re building with a community.</p></details>
 <details><summary>When does it launch?</summary><p>No date yet. We’ll announce milestones on Instagram first.</p></details>
 <details><summary>Who picks the name?</summary><p>You do. We’ll clear a shortlist for trademark and handle availability, then the community votes at 10,000 followers.</p></details></section>
-
-<section><h2>Sources</h2><ol class="refs">
+<section class="l"><h2 class="rv">Sources</h2><ol class="refs">
 <li id="r1">Nouveau S, et al. Skin hyperpigmentation in Indian population: insights and best practice. <i>Indian J Dermatol</i>. 2016;61(5):487–495. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5029232">PMC5029232</a></li>
 <li id="r2">Hyperpigmentation disorders management in India: a Delphi-based expert consensus. <i>J Cosmet Dermatol</i>. 2026. <a href="https://doi.org/10.1111/jocd.71188">doi:10.1111/jocd.71188</a></li>
 <li id="r5">Effects of topical retinoids on acne and post-inflammatory hyperpigmentation in patients with skin of color. <i>Am J Clin Dermatol</i>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8776661">PMC8776661</a></li>
@@ -258,29 +331,15 @@ if(C.FORM_URL){try{fetch(C.FORM_URL,{method:"POST",mode:"no-cors",headers:{"Cont
 $("dm").textContent=msg+" Follow along so you don’t miss the vote.";show("done")});
 </script>
 <script>
-/* MOTION: separate script so an error above can't leave content hidden */
-(function(){var d=document.documentElement;if(!d.classList.contains("mo"))return;
-try{var q=function(s){return [].slice.call(document.querySelectorAll(s))};
-q(".cards").forEach(function(g){[].forEach.call(g.children,function(c,i){c.style.setProperty("--d",(i*0.12)+"s")})});
-q("header .sub").forEach(function(e){e.style.setProperty("--d",".25s")});q(".sr").forEach(function(e){e.style.setProperty("--d",".4s")});
-q(".q").forEach(function(e){e.style.setProperty("--d",".55s")});q("#fw").forEach(function(e){e.style.setProperty("--d",".65s")});
-q(".pc").forEach(function(e,i){e.style.setProperty("--i",i)});
-function count(h){var m=h.textContent.match(/^(\d+)(.*)$/);if(!m)return;var n=+m[1],t0=null;(function f(t){t0=t0||t;var k=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-k,3);h.textContent=Math.round(n*e)+m[2];if(k<1)requestAnimationFrame(f)})(performance.now())}
-var fb=document.getElementById("fb"),fw=fb.style.width;
-var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;var t=x.target;t.classList.add("in");io.unobserve(t);
-var h=t.matches(".c")&&t.querySelector("h3");if(h&&/^\d/.test(h.textContent))setTimeout(function(){count(h)},300);
-if(t.id=="fw")setTimeout(function(){fb.style.setProperty("width",fw,"important")},50)})},{rootMargin:"0px 0px -8% 0px",threshold:.12});
-q("header h1,header .sub,.sr,.q,#fw,section h2,section>.sub,.cards>.c,.note,details,.refs,.bw,footer").forEach(function(e){io.observe(e)});
-var sp=document.getElementById("sp"),hero=document.querySelector(".hero"),amb=q(".amb i"),fix=document.querySelector(".fix"),steps=document.querySelector(".steps"),tick=false;
-function frame(){tick=false;var y=scrollY,H=d.scrollHeight-innerHeight,vh=innerHeight;
-sp.style.transform="scaleX("+(H>0?y/H:0)+")";
-if(y<vh*1.2&&hero){hero.style.transform="translate3d(0,"+(y*0.38)+"px,0) scale("+(1+y*0.00035)+")";hero.style.opacity=Math.max(0,1-y/(vh*0.9))}
-if(amb[0])amb[0].style.transform="translate3d("+(Math.sin(y/900)*6)+"vmax,"+(-y*0.12)+"px,0)";
-if(amb[1])amb[1].style.transform="translate3d("+(Math.cos(y/700)*-5)+"vmax,"+(-y*0.22)+"px,0)";
-if(fix)fix.classList.toggle("up",y>vh*0.45||H<40);
-if(steps){var r=steps.getBoundingClientRect(),p=(vh*0.75-r.top)/r.height;steps.style.setProperty("--sp",Math.max(0,Math.min(1,p)).toFixed(3))}}
-function on(){if(!tick){tick=true;requestAnimationFrame(frame)}}
-addEventListener("scroll",on,{passive:true});addEventListener("resize",on);frame();
+/* MOTION (redesign): reveal on scroll, panel scale-in, progress bar. Off for reduced motion. */
+(function(){var d=document.documentElement,q=function(s){return [].slice.call(document.querySelectorAll(s))};
+try{var b=document.getElementById("ig1b");if(b)b.href=IG}catch(e){}
+if(!d.classList.contains("mo"))return;
+try{q(".rail,.strip").forEach(function(r){[].forEach.call(r.children,function(c,i){c.style.setProperty("--i",i)})});
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.08});
+q(".rv,.panel,.sr,.rail").forEach(function(e){io.observe(e)});q(".panel .wrap").forEach(function(e){io.observe(e)});
+var sp=document.getElementById("sp"),t=false;function f(){t=false;var H=d.scrollHeight-innerHeight;sp.style.transform="scaleX("+(H>0?scrollY/H:0)+")"}
+addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(f)}},{passive:true});f();
 }catch(e){d.classList.remove("mo")}})();
 </script>
 <script src="assets/js/chain.js"></script>

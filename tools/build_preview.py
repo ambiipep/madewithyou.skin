@@ -1,4 +1,4 @@
-"""Builds preview.html (editorial panel redesign) from index.html: new layout + CSS, and the original
+"""ONE-OFF (used Dec 12, 2026 to create the redesigned index.html; it expects the pre-redesign markup, now in assets/archive/index-before-redesign-2026-12-12.html). Builds preview.html (editorial panel redesign) from index.html: new layout + CSS, and the original
 main <script> (config, series lists S and P, survey, quiz) copied verbatim so nothing functional changes."""
 import re, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
