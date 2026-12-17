@@ -121,13 +121,47 @@ footer{padding:56px 0 24px;font-size:13px;color:var(--mu2)}
 .mo .rail>*,.mo .strip>*{opacity:0;transform:translateX(50px);transition:opacity .7s,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(.15s + var(--i,0)*80ms)}
 .mo .in .rail>*,.mo .in .strip>*{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* GHK-Cu hero ingredient panel (Cobalt Pop) */
+.p-cob{background:radial-gradient(80% 55% at 70% 20%,#2a4dff55 0%,transparent 60%),radial-gradient(60% 40% at 10% 90%,#ff844233 0%,transparent 60%),#090c22;--em:#ff9a5a}
+.p-cob .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#ffb98c;margin-bottom:14px}
+.p-cob .eyebrow i{width:8px;height:8px;border-radius:50%;background:#ff8442;box-shadow:0 0 0 0 #ff8442;animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,132,66,.6)}100%{box-shadow:0 0 0 12px rgba(255,132,66,0)}}
+.gk{display:grid;gap:12px;margin-top:30px}@media(min-width:900px){.gk{grid-template-columns:1.05fr 1fr}}
+.gw{background:rgba(120,150,255,.07);border:1px solid rgba(140,170,255,.22);border-radius:24px;padding:22px;color:#fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.gw h3{font-size:26px;letter-spacing:-.03em;margin:0 0 6px}.gw .k{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9fb6ff;margin-bottom:10px}
+.gw p.s{margin:0;font-size:15px;opacity:.75}
+.molw{position:relative;height:260px;margin:4px -8px 0}.molw canvas{width:100%;height:100%;display:block;cursor:pointer}
+.molt{min-height:46px;font-size:15px;opacity:.9;text-align:center;margin-top:-4px}.molt b{color:#ffb98c}
+.gq{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 6px}
+.gq button{border:1.5px solid rgba(160,185,255,.35);background:rgba(255,255,255,.04);color:#fff;border-radius:16px;padding:16px 6px;font:600 22px Inter,sans-serif;cursor:pointer;transition:transform .2s,border-color .2s,background .3s}
+.gq button:hover{transform:translateY(-2px);border-color:#fff}.gq button.ok{background:#3a62ff;border-color:#8fa8ff}.gq button.no{opacity:.45}
+.gr{min-height:0;overflow:hidden;transition:max-height .6s ease;max-height:0}.gr.on{max-height:420px}
+.gr .big2{font-size:64px;font-weight:700;letter-spacing:-.05em;color:#ff9a5a;line-height:1;margin:10px 0 4px}
+.gr p{margin:6px 0 0;font-size:15px;opacity:.85}
+.shelf{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.shelf button{border:1.5px solid rgba(160,185,255,.35);background:rgba(255,255,255,.04);color:#fff;border-radius:999px;padding:10px 15px;font:600 14px Inter,sans-serif;cursor:pointer}
+.shelf button.on{background:#fff;color:#0b1030;border-color:#fff}
+.rt{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rt .col{background:rgba(255,255,255,.05);border-radius:18px;padding:14px}.rt h4{margin:0 0 8px;font-size:15px;letter-spacing:.06em;text-transform:uppercase;opacity:.8}
+.rt ol{margin:0;padding:0;list-style:none}.rt li{display:flex;align-items:center;gap:8px;font-size:15px;padding:5px 0;opacity:0;transform:translateY(8px);animation:li .45s forwards;animation-delay:calc(var(--i)*70ms)}
+@keyframes li{to{opacity:1;transform:none}}
+.rt li i{width:9px;height:9px;border-radius:50%;background:#7c8bb8;flex:0 0 auto}.rt li.gc i{background:#3a62ff;box-shadow:0 0 10px #3a62ff}.rt li.gc{color:#b9c9ff;font-weight:600}.rt li.gv i{background:#ff8442;box-shadow:0 0 10px #ff8442}
+.wk{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}.wk span{flex:1 0 12%;text-align:center;font-size:12px;font-weight:700;border-radius:10px;padding:8px 2px;background:rgba(58,98,255,.25)}.wk span.a{background:rgba(255,132,66,.3)}
+.tips{font-size:14px;opacity:.85;margin:10px 0 0;padding-left:18px}.tips li{margin:4px 0}
+.mk{display:flex;gap:12px;align-items:center;width:100%;text-align:left;border:1.5px solid rgba(160,185,255,.3);background:rgba(255,255,255,.04);color:#fff;border-radius:16px;padding:14px;margin-top:9px;font:600 15px Inter,sans-serif;cursor:pointer}
+.mk b{flex:0 0 26px;height:26px;border-radius:8px;border:2px solid rgba(255,255,255,.5);display:grid;place-items:center;font-size:14px}.mk.on{border-color:#ff9a5a}.mk.on b{background:#ff8442;border-color:#ff8442}
+.mk small{display:block;font-weight:400;opacity:.7;margin-top:2px}
+.sc{display:flex;align-items:center;justify-content:space-between;margin-top:14px;padding:14px 16px;border-radius:16px;background:rgba(58,98,255,.18)}
+.sc strong{font-size:34px;letter-spacing:-.04em;color:#ff9a5a}.sc span{font-size:14px;max-width:70%;opacity:.9}
+.p-cob .pb.c{background:#ff8442;color:#140b05}
+.ann .tk{display:inline-block;transition:opacity .4s,transform .4s}.ann .tk.out{opacity:0;transform:translateY(-6px)}
 </style>
 <script>try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver"in window)document.documentElement.classList.add("mo")}catch(e){}</script>
 </head><body>
 <div class="sp" id="sp" aria-hidden="true"></div>
 <div class="ann">Peptides, decoded: a new science post every day <a href="#decoded">Start with Day 1 →</a></div>
 <nav><div class="wrap"><a class="lg" href="#top" id="top"><img src="assets/brand/logo-mark.png" alt="" height="24"><span id="bn"></span></a>
-<div class="np"><a href="#build">Help build it</a><a class="k" id="ign" target="_blank" rel="noopener">Instagram</a></div></div></nav>
+<div class="np"><a href="#ghk">GHK-Cu</a><a href="#build">Help build it</a><a class="k" id="ign" target="_blank" rel="noopener">Instagram</a></div></div></nav>
 
 <header><div class="wrap">
 <h1 class="rv">Skincare that starts <em>with you.</em></h1>
@@ -142,6 +176,32 @@ footer{padding:56px 0 24px;font-size:13px;color:var(--mu2)}
 <a class="sm" href="#why"><span>Why <em>peptides?</em></span><img src="assets/web/th-receptor.jpg" alt=""></a>
 </div></div>
 </div></header>
+
+<div class="panel p-cob" id="ghk"><div class="wrap">
+<div class="eyebrow rv"><i></i> Live now · Hero ingredient</div>
+<h2 class="rv">Meet our hero:<br><em>GHK-Cu.</em></h2>
+<p class="lead rv">A copper peptide your skin already makes<a class="as" href="#r10">*</a>. This week we’re unpacking it: what it is, what it does and how to use it right. Play with it below.</p>
+<div class="btns rv"><a class="pb c" href="#ghkplay">Try the 4 quick tools</a><a class="pb o" href="#gstrip">See the series</a></div>
+<div class="rh"><h3>The GHK-Cu series</h3><span><span class="live" id="grl"><i></i></span> <span id="grc"></span></span></div>
+<div class="sr"><div class="strip" id="gstrip" role="list"></div></div>
+<div class="gk" id="ghkplay">
+<div class="gw rv"><div class="k">Tool 1 · Tap the molecule</div><h3>What’s in the name?</h3><p class="s">Tap each bead to see what it is.</p>
+<div class="molw"><canvas id="ghkc" aria-label="Interactive GHK-Cu model: three amino acid beads G, H and K, holding a copper ion" role="img"></canvas></div>
+<div class="molt" id="ghkt" aria-live="polite">G + H + K = three amino acids. <b>Cu</b> = copper.</div></div>
+<div class="gw rv"><div class="k">Tool 2 · Guess the number</div><h3>How much less wrinkle volume?</h3><p class="s">In an 8-week double-blind study, women used a GHK-Cu serum twice a day. Compared with a plain serum, wrinkle volume dropped by…</p>
+<div class="gq" id="gq"><button data-v="15">15%</button><button data-v="30">30%</button><button data-v="55.8">55.8%</button></div>
+<div class="gr" id="gres"><div class="big2"><span id="gnum">0</span>%</div><p id="gmsg"></p><p style="font-size:13px;opacity:.65">Badenhorst et al. 2016, as summarised in Pickart &amp; Margolina 2018<a class="as" href="#r10">*</a>.</p></div></div>
+<div class="gw rv"><div class="k">Tool 3 · Build your routine</div><h3>What’s on your shelf?</h3><p class="s">Tap what you use. We’ll map where GHK-Cu fits.</p>
+<div class="shelf" id="shelf"><button data-p="c" class="on">GHK-Cu serum</button><button data-p="v">Vitamin C (L-ascorbic acid)</button><button data-p="a">Acid exfoliant (AHA/BHA)</button><button data-p="m" class="on">Moisturiser</button><button data-p="s">Sunscreen</button></div>
+<div class="rt" id="rt"></div><div id="rwk"></div><ul class="tips" id="rtip"></ul></div>
+<div class="gw rv"><div class="k">Tool 4 · Quick self-check</div><h3>Are you wasting your GHK-Cu?</h3><p class="s">Tap any that sound like you.</p>
+<button class="mk" data-m="1"><b></b><span>I layer it with vitamin C in the same step<small>Copper speeds up vitamin C’s breakdown<a class="as" href="#r11">*</a>.</small></span></button>
+<button class="mk" data-m="2"><b></b><span>I use it right after a strong acid exfoliant<small>GHK-Cu stayed stable at pH 4.5–7.4 in lab tests<a class="as" href="#r12">*</a>.</small></span></button>
+<button class="mk" data-m="3"><b></b><span>I gave up after two weeks<small>The studies ran 8 to 12 weeks<a class="as" href="#r10">*</a>.</small></span></button>
+<div class="sc"><span id="scm">0 of 3. You’re already using it right.</span><strong id="scn">0/3</strong></div></div>
+</div>
+<p class="fine">General guidance drawn from published studies, not medical advice. Topical cosmetic use only. Patch-test any new product. There’s no product yet and nothing here is for sale.</p>
+</div></div>
 
 <div class="panel p-gold" id="decoded"><div class="wrap">
 <div class="ctr"><h2 class="rv">One molecule family.<br><em>The whole brand.</em></h2>
@@ -234,7 +294,10 @@ footer{padding:56px 0 24px;font-size:13px;color:var(--mu2)}
 <li id="r5">Effects of topical retinoids on acne and post-inflammatory hyperpigmentation in patients with skin of color. <i>Am J Clin Dermatol</i>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8776661">PMC8776661</a></li>
 <li id="r7">Navarrete-Solís J, et al. Niacinamide 4% versus hydroquinone 4% in melasma. <i>Dermatol Res Pract</i>. 2011. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3142702">PMC3142702</a></li>
 <li id="r8">Robinson LR, et al. Topical palmitoyl pentapeptide provides improvement in photoaged human facial skin. <i>Int J Cosmet Sci</i>. 2005;27(3):155–160. Subjects were Caucasian women. <a href="https://pubmed.ncbi.nlm.nih.gov/18492182/">PMID 18492182</a></li>
-<li id="r9">Gorouhi F, Maibach HI. Role of topical peptides in preventing or treating aged skin. <i>Int J Cosmet Sci</i>. 2009;31(5):327–345. <a href="https://pubmed.ncbi.nlm.nih.gov/19570099/">PMID 19570099</a></li></ol></section>
+<li id="r9">Gorouhi F, Maibach HI. Role of topical peptides in preventing or treating aged skin. <i>Int J Cosmet Sci</i>. 2009;31(5):327–345. <a href="https://pubmed.ncbi.nlm.nih.gov/19570099/">PMID 19570099</a></li>
+<li id="r10">Pickart L, Margolina A. Regenerative and protective actions of the GHK-Cu peptide in the light of the new gene data. <i>Int J Mol Sci</i>. 2018;19(7):1987. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6073405">PMC6073405</a>. Includes Badenhorst T, et al. <i>J Aging Sci</i>. 2016;4(3):166.</li>
+<li id="r11">Buettner GR, Jurkiewicz BA. Catalytic metals, ascorbate and free radicals: combinations to avoid. <i>Radiat Res</i>. 1996;145(5):532–541. <a href="https://doi.org/10.2307/3579271">doi:10.2307/3579271</a></li>
+<li id="r12">Badenhorst T, Svirskis D, Wu Z. Physicochemical characterization of native glycyl-l-histidyl-l-lysine tripeptide for wound healing and anti-aging: a preformulation study for dermal delivery. <i>Pharm Dev Technol</i>. 2016;21(2):152–160. <a href="https://doi.org/10.3109/10837450.2014.979944">doi:10.3109/10837450.2014.979944</a></li></ol></section>
 <footer>Educational content, not medical advice. Product claims are cosmetic. Not affiliated with any other brand. © <span id="yr"></span></footer>
 </div>
 <div class="fix"><a class="btn a" id="ig3" target="_blank" rel="noopener"></a></div>
@@ -329,6 +392,57 @@ if(k=="list"){data.email=$("em").value.trim();if(!/^\S+@\S+\.\S+$/.test(data.ema
 if(C.FORM_URL){try{fetch(C.FORM_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify(data)})}catch(x){}}
 
 $("dm").textContent=msg+" Follow along so you don’t miss the vote.";show("done")});
+</script>
+<script>
+/* GHK-Cu panel: series strip, molecule, guess, routine builder, self-check */
+(function(){try{
+var G=[{n:1,t:"What GHK-Cu actually means",at:"2026-12-15T18:00",img:"assets/web/ghk-d1.jpg",alt:"GHK-Cu Day 1: glass model of the G, H, K amino acids holding a copper sphere",url:"https://www.instagram.com/p/Dg-CR0FDW7R/"},
+{n:2,t:"What it does for your skin",at:"2026-12-17T08:00",img:"assets/web/ghk-d2.jpg",alt:"GHK-Cu Day 2: a measuring cylinder of blue liquid, 55.8% less wrinkle volume",url:"https://www.instagram.com/reel/DhCHCumPxUy/"},
+{n:3,t:"How to use it right",at:"2026-12-18T08:00",img:"assets/web/ghk-d3.jpg",alt:"GHK-Cu Day 3: a glowing blue droplet, You bought GHK-Cu. Don’t waste a drop.",url:null}];
+strip(G,"gstrip","grc","grl","Day",true);
+/* molecule */
+var cv=$("ghkc"),cx=cv.getContext("2d"),sel=-1,T0=performance.now(),vis=false,dpr=Math.min(2,devicePixelRatio||1);
+var B=[{l:"G",n:"Glycine",d:"the smallest amino acid"},{l:"H",n:"Histidine",d:"helps grip the copper"},{l:"K",n:"Lysine",d:"the third amino acid"},{l:"Cu",n:"Copper",d:"the ion the peptide carries, and why serums look blue"}];
+function pos(w,h,t){var s=Math.min(w/560,1),y=h*.58;return [[w/2-170*s,y+30*s+6*Math.sin(t)],[w/2,y-20*s+6*Math.sin(t+1)],[w/2+170*s,y+30*s+6*Math.sin(t+2)],[w/2-85*s,y-125*s+8*Math.sin(t*1.3)]]}
+function ball(x,y,r,c1,c2,on){var g=cx.createRadialGradient(x-r*.35,y-r*.4,r*.1,x,y,r*1.1);g.addColorStop(0,c1);g.addColorStop(1,c2);
+cx.shadowColor=on?"#fff":c1;cx.shadowBlur=on?34:22;cx.beginPath();cx.arc(x,y,r,0,7);cx.fillStyle=g;cx.fill();cx.shadowBlur=0;
+cx.beginPath();cx.ellipse(x-r*.35,y-r*.42,r*.28,r*.16,-.5,0,7);cx.fillStyle="rgba(255,255,255,.6)";cx.fill()}
+function draw(now){if(!vis)return;var w=cv.clientWidth,h=cv.clientHeight;if(cv.width!=w*dpr){cv.width=w*dpr;cv.height=h*dpr}cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,w,h);
+var t=(now-T0)/900,P=pos(w,h,t),s=Math.min(w/560,1);cx.lineCap="round";cx.lineWidth=8*s;cx.strokeStyle="rgba(140,170,255,.55)";cx.beginPath();cx.moveTo(P[0][0],P[0][1]);cx.lineTo(P[1][0],P[1][1]);cx.lineTo(P[2][0],P[2][1]);cx.stroke();
+cx.setLineDash([8,8]);cx.lineWidth=3;cx.strokeStyle="rgba(255,190,140,.85)";[0,1].forEach(function(i){cx.beginPath();cx.moveTo(P[3][0],P[3][1]);cx.lineTo(P[i][0],P[i][1]);cx.stroke()});cx.setLineDash([]);
+P.forEach(function(p,i){var cu=i==3,r=(cu?34:46)*s*(sel==i?1.15:1);ball(p[0],p[1],r,cu?"#ffc7a0":"#9fb6ff",cu?"#c4521a":"#2140d8",sel==i);
+cx.fillStyle=cu?"#1a0b03":"#fff";cx.font="700 "+Math.round((cu?22:28)*s)+"px Inter,sans-serif";cx.textAlign="center";cx.textBaseline="middle";cx.fillText(B[i].l,p[0],p[1]+1)});
+requestAnimationFrame(draw)}
+new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis)requestAnimationFrame(draw)}).observe(cv);
+cv.addEventListener("click",function(ev){var r=cv.getBoundingClientRect(),x=ev.clientX-r.left,y=ev.clientY-r.top,P=pos(r.width,r.height,(performance.now()-T0)/900),best=-1,bd=1e9;
+P.forEach(function(p,i){var d=Math.hypot(p[0]-x,p[1]-y);if(d<bd){bd=d;best=i}});if(bd<80){sel=best;$("ghkt").innerHTML="<b>"+B[best].l+" = "+B[best].n+"</b>, "+B[best].d+"."}});
+/* guess */
+var done=false;[].forEach.call($("gq").children,function(b){b.addEventListener("click",function(){if(done)return;done=true;var v=+b.dataset.v;
+[].forEach.call($("gq").children,function(x){x.classList.add(+x.dataset.v==55.8?"ok":"no")});
+$("gmsg").textContent=v==55.8?"You got it. Wrinkle volume fell 55.8%, and wrinkle depth 32.8%, compared with a plain serum.":"Bigger than that: 55.8% less wrinkle volume, and 32.8% less wrinkle depth, compared with a plain serum.";
+$("gres").classList.add("on");var t0=performance.now();(function up(n){var k=Math.min(1,(n-t0)/1200),e=1-Math.pow(1-k,3);$("gnum").textContent=(55.8*e).toFixed(1);if(k<1)requestAnimationFrame(up)})(t0)})});
+/* routine builder */
+function routine(){var on={};[].forEach.call($("shelf").children,function(b){on[b.dataset.p]=b.classList.contains("on")});
+var am=["Gentle cleanser"],pm=["Gentle cleanser"],tips=[];
+if(on.v)am.push("v:Vitamin C");if(on.c&&!on.v)am.push("c:GHK-Cu");if(on.m)am.push("Moisturiser");am.push(on.s?"Sunscreen":"Sunscreen (add one)");
+if(on.c)pm.push("c:GHK-Cu"+(on.a?" (non-acid nights)":""));if(on.a)pm.push("v:Acid exfoliant"+(on.c?" (its own nights)":""));if(on.m)pm.push("Moisturiser");
+if(on.c&&on.v)tips.push("Vitamin C in the morning, GHK-Cu at night: copper speeds up vitamin C’s breakdown, so keep them in separate steps.");
+if(on.c&&on.a)tips.push("Give acids their own night. GHK-Cu stayed stable at pH 4.5–7.4 in lab tests, and strong acids are often more acidic.");
+if(on.c)tips.push("Give it 8–12 weeks: that’s how long the studies ran.");if(!on.c)tips.push("Add GHK-Cu to see where it fits.");
+function col(t,L){return '<div class="col"><h4>'+t+'</h4><ol>'+L.map(function(x,i){var c=x.indexOf("c:")==0?"gc":x.indexOf("v:")==0?"gv":"";return '<li class="'+c+'" style="--i:'+i+'"><i></i>'+x.replace(/^[cv]:/,"")+'</li>'}).join("")+'</ol></div>'}
+$("rt").innerHTML=col("☀ AM",am)+col("☾ PM",pm);
+$("rwk").innerHTML=on.c&&on.a?'<div class="wk">'+["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(function(d,i){var a=i==0||i==3;return '<span class="'+(a?"a":"")+'">'+d+"<br>"+(a?"Acid":"GHK-Cu")+"</span>"}).join("")+'</div><p style="font-size:12px;opacity:.6;margin:6px 0 0">An example week.</p>':"";
+$("rtip").innerHTML=tips.map(function(t){return "<li>"+t+"</li>"}).join("")}
+[].forEach.call($("shelf").children,function(b){b.addEventListener("click",function(){b.classList.toggle("on");routine()})});routine();
+/* self-check */
+var M=["0 of 3. You’re already using it right.","1 of 3. One easy fix, start tonight.","2 of 3. Two easy fixes, start tonight.","3 of 3. Fresh start: now you know."];
+[].forEach.call(document.querySelectorAll(".mk"),function(b){b.addEventListener("click",function(){b.classList.toggle("on");b.querySelector("b").textContent=b.classList.contains("on")?"✓":"";
+var n=document.querySelectorAll(".mk.on").length;$("scn").textContent=n+"/3";$("scm").textContent=M[n]})});
+/* rotating announcement */
+var A=[['Now on: GHK-Cu, our hero ingredient','#ghk','Try the tools →'],['2-minute skin survey: you decide what we make first','#build','Take it →'],['Peptides, decoded: a new science post every day','#decoded','Start Day 1 →']],ai=0,an=document.querySelector(".ann");
+an.innerHTML='<span class="tk"><span id="ant"></span> <a id="anl"></a></span>';function sa(){$("ant").textContent=A[ai][0];$("anl").href=A[ai][1];$("anl").textContent=A[ai][2]}sa();
+setInterval(function(){var tk=an.querySelector(".tk");tk.classList.add("out");setTimeout(function(){ai=(ai+1)%A.length;sa();tk.classList.remove("out")},400)},4500);
+}catch(e){console.log(e)}})();
 </script>
 <script>
 /* MOTION (redesign): reveal on scroll, panel scale-in, progress bar. Off for reduced motion. */
